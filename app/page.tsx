@@ -1,6 +1,8 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { Icon } from '@/components/Icon';
+import { Gallery } from '@/components/Gallery';
+import { GALLERY } from '@/lib/gallery';
 
 export default function HomePage() {
   return (
@@ -91,30 +93,6 @@ export default function HomePage() {
  </div>
 </section>
 
-<section className="band" aria-labelledby="galeria-t">
- <div className="wrap">
-  <div className="sec-head sec-head--c">
-   <p className="fp-eyebrow">Galería</p>
-   <h2 className="h-sec" id="galeria-t">Así se vive Finca Paraíso</h2>
-   <p className="lead">Fotos reales de la finca: la presa, el camping, los ranchos de glamping y las mañanas con café.</p>
-  </div>
-  <div className="gal">
-   <figure><Image src="/img/finca-camping-presa.jpg" alt="Casas de campaña, hamacas y ranchos frente a la presa" width={1280} height={960} sizes="(max-width: 600px) 80vw, 340px" /><figcaption>Casas de campaña, hamacas y ranchos frente a la presa</figcaption></figure>
-   <figure><Image src="/img/relax-presa.jpg" alt="Descansando frente a la presa" width={960} height={1280} sizes="(max-width: 600px) 80vw, 340px" /><figcaption>Descansando frente a la presa</figcaption></figure>
-   <figure><Image src="/img/kayak-presa.jpg" alt="Paseo en kayak" width={960} height={1280} sizes="(max-width: 600px) 80vw, 340px" /><figcaption>Paseo en kayak</figcaption></figure>
-   <figure><Image src="/img/camping-orilla.jpg" alt="Camping a la orilla al atardecer" width={960} height={1280} sizes="(max-width: 600px) 80vw, 340px" /><figcaption>Camping a la orilla al atardecer</figcaption></figure>
-   <figure><Image src="/img/glamping-la-mansion.jpg" alt="Glamping La Mansión por dentro" width={896} height={1195} sizes="(max-width: 600px) 80vw, 340px" /><figcaption>Glamping La Mansión por dentro</figcaption></figure>
-   <figure><Image src="/img/pesca-presa.jpg" alt="Pesca desde la orilla" width={828} height={1464} sizes="(max-width: 600px) 80vw, 340px" /><figcaption>Pesca desde la orilla</figcaption></figure>
-   <figure><Image src="/img/presa-amanecer.jpg" alt="Amanecer en la presa" width={960} height={1280} sizes="(max-width: 600px) 80vw, 340px" /><figcaption>Amanecer en la presa</figcaption></figure>
-   <figure><Image src="/img/cafe-fogata.jpg" alt="Café en el área de fogata" width={960} height={1280} sizes="(max-width: 600px) 80vw, 340px" /><figcaption>Café en el área de fogata</figcaption></figure>
-   <figure><Image src="/img/camping-colores.jpg" alt="Camping frente al agua" width={960} height={1280} sizes="(max-width: 600px) 80vw, 340px" /><figcaption>Camping frente al agua</figcaption></figure>
-   <figure><Image src="/img/glamping-la-casita.jpg" alt="Glamping La Casita" width={720} height={1280} sizes="(max-width: 600px) 80vw, 340px" /><figcaption>Glamping La Casita</figcaption></figure>
-   <figure><Image src="/img/camping-sendero.jpg" alt="Sendero entre las casas de campaña" width={960} height={1280} sizes="(max-width: 600px) 80vw, 340px" /><figcaption>Sendero entre las casas de campaña</figcaption></figure>
-   <figure><Image src="/img/glamping-rancho.jpg" alt="Rancho de glamping" width={1290} height={1526} sizes="(max-width: 600px) 80vw, 340px" /><figcaption>Rancho de glamping</figcaption></figure>
-  </div>
- </div>
-</section>
-
 <section className="band band--deep">
  <div className="wrap meal">
   <div className="sec-head" style={{margin:'0'}}>
@@ -131,7 +109,7 @@ export default function HomePage() {
  </div>
 </section>
 
-<section className="band band--sunk">
+<section className="band">
  <div className="wrap">
   <div className="sec-head sec-head--c">
    <h2 className="fp-brush">Así reservas<small>solo bajo reserva previa</small></h2>
@@ -145,6 +123,22 @@ export default function HomePage() {
   <div style={{display:'flex',justifyContent:'center',marginTop:'36px'}}><Link className="fp-btn fp-btn--sun" href="/reservar">Empezar mi cotización <Icon name="flecha" className="i" /></Link></div>
  </div>
 </section>
+
+<section className="band band--sunk" aria-labelledby="galeria-t">
+ <div className="wrap">
+  <div className="sec-head sec-head--c">
+   <p className="fp-eyebrow">Galería</p>
+   <h2 className="h-sec" id="galeria-t">Así se vive Finca Paraíso</h2>
+   <p className="lead">Fotos reales de la finca: la presa, el camping, los ranchos de glamping y las mañanas con café. Toca una foto para verla en grande.</p>
+  </div>
+  <Gallery photos={GALLERY} limit={9} />
+  <div style={{display:'flex',justifyContent:'center',gap:'12px',flexWrap:'wrap',marginTop:'32px'}}>
+   <Link className="fp-btn fp-btn--primary" href="/galeria">Ver todas las fotos <Icon name="flecha" className="i" /></Link>
+   <Link className="fp-btn fp-btn--sun" href="/reservar">Quiero ir</Link>
+  </div>
+ </div>
+</section>
+
 
     </>
   );
