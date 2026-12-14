@@ -6,7 +6,7 @@ import { BreadcrumbLd } from '@/components/Breadcrumb';
 import { JsonLd } from '@/components/JsonLd';
 import { Icon } from '@/components/Icon';
 import { WEDDINGS } from '@/lib/gallery';
-import { SITE, waLink } from '@/lib/site';
+import { SITE, WEDDING_PLANS, waLink } from '@/lib/site';
 import { pageMeta, SITE_URL } from '@/lib/seo';
 
 export const metadata: Metadata = pageMeta({
@@ -21,7 +21,7 @@ const POINTS: { icon: Parameters<typeof Icon>[0]['name']; title: string; text: s
   { icon: 'presa', title: 'Ceremonia frente a la presa', text: 'Un área abierta a la orilla del agua, con las montañas de fondo y los árboles dando sombra.' },
   { icon: 'hoja', title: 'Rodeados de naturaleza', text: 'Grama, árboles y ranchos de cana: un escenario natural que no necesita mucha decoración.' },
   { icon: 'carpa', title: 'Tus invitados se pueden quedar', text: 'Combina la celebración con camping o glamping para que la fiesta siga al día siguiente.' },
-  { icon: 'olla', title: 'Comida a leña', text: 'Pregúntanos por el servicio de comida tipo buffet para tu grupo.' },
+  { icon: 'olla', title: 'Comida tipo buffet', text: 'Servicio de comida tipo buffet para tus invitados, incluido en los dos planes.' },
 ];
 
 export default function BodasPage() {
@@ -46,7 +46,7 @@ export default function BodasPage() {
             <p className="crumb"><Link href="/">Inicio</Link> / Bodas y eventos</p>
             <p className="fp-eyebrow">Bodas y eventos</p>
             <h1>Tu boda a la orilla de la presa</h1>
-            <p className="lead">Di «sí» frente al agua y las montañas de Jayaco, en un escenario natural para celebrar con tu familia y amigos.</p>
+            <p className="lead">Di «sí» frente al agua y las montañas de Jayaco. Nos encargamos de todo: wedding planner, montaje, decoración y comida, con el Plan básico o el Plan full.</p>
             <div className="chips" style={{ gap: 12 }}>
               <a className="fp-btn fp-btn--sun" href={waLink(MSG)} target="_blank" rel="noopener"><Icon name="mensaje" className="i" />Cotizar mi boda por WhatsApp</a>
             </div>
@@ -69,7 +69,41 @@ export default function BodasPage() {
         </div>
       </section>
 
-      <section className="band band--sunk" aria-labelledby="bodas-gal">
+      <section className="band band--sunk" aria-labelledby="bodas-planes">
+        <div className="wrap">
+          <div className="sec-head sec-head--c">
+            <p className="fp-eyebrow">Planes de boda</p>
+            <h2 className="h-sec" id="bodas-planes">Elige cómo quieres celebrar</h2>
+            <p className="lead">Dos planes con todo organizado por nosotros. Cuéntanos la fecha y la cantidad de invitados y te enviamos la cotización.</p>
+          </div>
+          <div className="plans">
+            {WEDDING_PLANS.map((pl) => {
+              const full = pl.id === 'full';
+              const msg = `Hola Finca Paraíso, quiero cotizar el ${pl.name} para mi boda. Fecha tentativa: ___. Cantidad de invitados: ___.`;
+              return (
+                <article key={pl.id} className={'fp-plan' + (full ? ' fp-plan--featured' : '')}>
+                  {full && <span className="fp-plan__ribbon fp-badge fp-badge--sun">Todo incluido</span>}
+                  <div className="fp-plan__body">
+                    <p className="fp-eyebrow">Bodas</p>
+                    <h3 className="fp-plan__name">{pl.name}</h3>
+                    <ul className="wplan">
+                      {pl.items.map((it, i) => (
+                        <li key={it} className={full && i >= 5 ? 'is-extra' : undefined}><Icon name="check" />{it}{full && i >= 5 && <small>Solo en Plan full</small>}</li>
+                      ))}
+                    </ul>
+                    <p className="small">Precio según fecha y cantidad de invitados.</p>
+                    <div className="fp-plan__cta">
+                      <a className={'fp-btn fp-btn--block' + (full ? ' fp-btn--sun' : '')} href={waLink(msg)} target="_blank" rel="noopener"><Icon name="mensaje" className="i" />Cotizar {pl.name}</a>
+                    </div>
+                  </div>
+                </article>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
+      <section className="band" aria-labelledby="bodas-gal">
         <div className="wrap">
           <div className="sec-head sec-head--c">
             <p className="fp-eyebrow">Bodas en Finca Paraíso</p>
@@ -80,7 +114,7 @@ export default function BodasPage() {
         </div>
       </section>
 
-      <section className="band">
+      <section className="band band--sunk">
         <div className="wrap sec-head sec-head--c" style={{ marginBottom: 0 }}>
           <h2 className="fp-brush">Hablemos de tu evento</h2>
           <p className="lead">Cuéntanos la fecha, la cantidad de invitados y qué tienes en mente, y te enviamos una propuesta.</p>

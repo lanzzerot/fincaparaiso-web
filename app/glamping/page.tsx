@@ -22,7 +22,7 @@ export default function GlampingPage() {
    <p className="lead">Glamping de techo de cana en un área exclusiva y privada, con cama de verdad, baño y ducha propios. Camping con comodidad.</p>
    <div className="chips"><span className="fp-badge"><Icon name="usuarios" />Capacidad: 25 personas</span><span className="fp-badge fp-badge--forest">Área exclusiva y privada</span></div>
   </div>
-  <Image src="/img/glamping-rancho.jpg" alt="Glamping con techo de cana, casa de campaña y sillas rojas" width={1290} height={1526} style={{objectPosition:'50% 70%'}} sizes="(max-width: 820px) 100vw, 50vw" priority />
+  <Image src="/img/glamping-principal.jpg" alt="Glamping bajo techo de cana con dos camas, sillas rojas y hamaca entre los árboles" width={896} height={1195} style={{objectPosition:'50% 68%'}} sizes="(max-width: 820px) 100vw, 50vw" priority />
  </div>
 </section>
 <section className="band">

@@ -6,7 +6,7 @@ const ROUTES: [string, number, string[]][] = [
   ['', 1, ['finca-camping-presa', 'relax-presa', 'camping-orilla', 'camping-colores', 'cafe-fogata', 'presa-amanecer']],
   ['/reservar', 0.9, []],
   ['/camping', 0.9, ['camping-colores', 'camping-orilla', 'camping-sendero']],
-  ['/glamping', 0.9, ['glamping-rancho', 'glamping-la-casita', 'glamping-la-mansion']],
+  ['/glamping', 0.9, ['glamping-principal', 'glamping-rancho', 'glamping-la-casita', 'glamping-la-mansion']],
   ['/pasadia', 0.9, ['relax-presa', 'presa-amanecer']],
   ['/comidas', 0.7, ['comida-almuerzo', 'comida-cena', 'comida-desayuno']],
   ['/actividades', 0.7, ['kayak-presa', 'act-fogata', 'pesca-presa', 'camping-sendero', 'paseo-caballo', 'paddle-presa']],

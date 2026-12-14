@@ -68,6 +68,12 @@ export const RULES: [string, string][] = [
   ['calma', 'Respeta el descanso de los demás clientes.'],
 ];
 
+/* Planes de bodas (precio a cotizar) */
+export const WEDDING_PLANS = [
+  { id: 'basico', name: 'Plan básico', items: ['Instalaciones', 'Wedding planner', 'Montaje y mobiliario', 'Decoración', 'Servicio de comida'] },
+  { id: 'full', name: 'Plan full', items: ['Instalaciones', 'Wedding planner', 'Montaje y mobiliario', 'Decoración', 'Servicio de comida', 'Maestría de ceremonia', 'Música en vivo', 'Cobertura fotográfica'] },
+] as const;
+
 export const PACK = ['Bulto o mochila', 'Foco y abanico portátil', 'Bloqueador solar', 'Repelente', 'Productos de aseo', 'Toalla y sábanas', 'Tenis o crocs', 'Silla de playa', 'Traje de baño', 'Neverita con hielo', 'Snack', 'Medicamentos'];
 
 export const FAQ: [string, string][] = [
@@ -85,7 +91,7 @@ export const FAQ: [string, string][] = [
   ['¿Puedo cocinar?', 'Sí. El camping y la pasadía incluyen la cocina a leña, el BBQ, el horno de pizza y sus utensilios; solo friégalos al terminar. También ofrecemos el Combo de las 3 comidas a RD$1,700 por persona para grupos de 10 o más.'],
   ['¿El área es privada?', 'El camping es un área compartida con otros huéspedes. Si buscas privacidad, el glamping está en un área exclusiva.'],
   ['¿Hay horario para la música?', 'No se permite música en la enramada. En las demás áreas, máximo hasta las 10:30 p.m. y solo con bocinas pequeñas. Tampoco se puede acceder a la presa después de las 6:30 p.m.'],
-  ['¿Se pueden hacer bodas o eventos?', 'Sí. La finca tiene un área al aire libre frente a la presa para ceremonias y celebraciones. Escríbenos por WhatsApp con la fecha y la cantidad de invitados para enviarte una propuesta.'],
+  ['¿Se pueden hacer bodas o eventos?', 'Sí, frente a la presa. Tenemos dos planes: el Plan básico (instalaciones, wedding planner, montaje y mobiliario, decoración y servicio de comida) y el Plan full, que además incluye maestría de ceremonia, música en vivo y cobertura fotográfica. Escríbenos por WhatsApp con la fecha y la cantidad de invitados para cotizar.'],
   ['¿Ofrecen masajes?', 'Sí, con Nature Massage: Relajante (45 min) RD$2,500, Descontracturante (45 min) RD$3,000, Descarga muscular superior (30 min) RD$2,000 y Masaje facial (15 min) RD$400. Se reservan para un mínimo de 5 personas; agrégalos en el cotizador.'],
   ['¿Hay mosquitos o ranas?', 'Estamos junto a la presa: trae repelente, protector solar y ropa de manga larga. También aparecen ranas; si les tienes fobia, no te recomendamos reservar.'],
 ];
