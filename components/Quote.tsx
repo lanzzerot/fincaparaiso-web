@@ -2,7 +2,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { useSearchParams } from 'next/navigation';
 import { EXTRAS, MASSAGES, MASSAGE_MIN, MASSAGE_PARTNER, PLANS, PRICES, SITE, money, waLink, type Exp, type PlanId, type PerUnit } from '@/lib/site';
-import { DEFAULT_QUOTE, calc, fmtDate, localISO, message, title, type QuoteState } from '@/lib/quote';
+import { DEFAULT_QUOTE, MAX_NIGHTS_GROUP, OPEN_GROUP, calc, fmtDate, isOpenGroup, localISO, message, nightsOf, title, type QuoteState } from '@/lib/quote';
 import { Icon } from './Icon';
 
 const KEY = 'fp-quote';
@@ -34,6 +34,7 @@ export function Quote() {
     if (plan && plan in PRICES) base = { ...base, plan: plan as PlanId, exp: PRICES[plan as PlanId].exp };
     if (plan === 'comidas') base = { ...base, meals: true, ...(base.exp === 'pasadia' ? { exp: 'camping' as Exp, plan: 'camping-sencillo' as PlanId } : {}) };
     setQ(base); setMinDate(localISO(new Date())); loaded.current = true;
+    if (window.location.hash === '#masajes') window.setTimeout(() => document.getElementById('masajes')?.scrollIntoView({ behavior: 'smooth', block: 'center' }), 200);
   }, [params]);
 
   useEffect(() => {
@@ -79,15 +80,24 @@ export function Quote() {
             <div className="two">
               <label className="fp-field"><span>Fecha de {pd ? 'visita' : 'llegada'}</span>
                 <input type="date" min={minDate} value={q.date} onChange={(e) => set({ date: e.target.value })} />
-                <small>{q.date ? fmtDate(q.date) : 'Viernes, sábado, domingo o lunes feriado.'}</small>
+                <small>{q.date ? fmtDate(q.date) : isOpenGroup(q) ? 'Cualquier día de la semana.' : 'Viernes, sábado, domingo o lunes feriado.'}</small>
               </label>
               {!pd && (
                 <div className="fp-field"><span>Noches</span>
-                  <div className="fp-chips" role="group" aria-label="Noches">
-                    {([1, 2] as const).map((n) => (
-                      <button key={n} type="button" className="fp-chip" aria-pressed={q.n === n} onClick={() => set({ n })}><Icon name="luna" />{n} noche{n > 1 ? 's' : ''}</button>
-                    ))}
-                  </div>
+                  {isOpenGroup(q) ? (
+                    <div className="fp-stepper" style={{ alignSelf: 'flex-start' }}>
+                      <button type="button" aria-label="Quitar noche" disabled={q.n <= 1} onClick={() => set({ n: Math.max(1, q.n - 1) })}>−</button>
+                      <output>{q.n}</output>
+                      <button type="button" aria-label="Agregar noche" disabled={q.n >= MAX_NIGHTS_GROUP} onClick={() => set({ n: Math.min(MAX_NIGHTS_GROUP, q.n + 1) })}>+</button>
+                    </div>
+                  ) : (
+                    <div className="fp-chips" role="group" aria-label="Noches">
+                      {([1, 2] as const).map((n) => (
+                        <button key={n} type="button" className="fp-chip" aria-pressed={nightsOf(q) === n} onClick={() => set({ n })}><Icon name="luna" />{n} noche{n > 1 ? 's' : ''}</button>
+                      ))}
+                    </div>
+                  )}
+                  <small>{isOpenGroup(q) ? `Grupo de más de ${OPEN_GROUP} personas: elige las noches y los días que quieran.` : `Viernes a domingo, 1 o 2 noches. Grupos de más de ${OPEN_GROUP} personas pueden elegir más noches y otros días.`}</small>
                 </div>
               )}
             </div>
@@ -115,7 +125,7 @@ export function Quote() {
             {!pd && (
               <div className="ppl"><div><span>Early check in<small>RD$300 por persona</small></span><Stepper k="ea" q={q} set={set} label="persona de early check in" /></div></div>
             )}
-            <div className="fp-field"><span>Masajes con {MASSAGE_PARTNER} <small style={{ display: 'inline' }}>· mínimo {MASSAGE_MIN} personas</small></span>
+            <div className="fp-field" id="masajes"><span>Masajes con {MASSAGE_PARTNER} <small style={{ display: 'inline' }}>· mínimo {MASSAGE_MIN} personas</small></span>
               <div className="ppl">
                 {MASSAGES.map((m) => {
                   const k = q.ms?.[m.id] ?? 0;

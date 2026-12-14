@@ -80,8 +80,8 @@ export default function HomePage() {
    <Image src="/img/kayak-presa.jpg" alt="Dos personas en kayak en la presa" width={960} height={1280} style={{objectPosition:'50% 60%'}} sizes="(max-width: 820px) 100vw, 50vw" />
    <Image src="/img/act-fogata.jpg" alt="Fogata de noche junto al agua" width={126} height={212} sizes="(max-width: 820px) 100vw, 50vw" />
    <Image src="/img/pesca-presa.jpg" alt="Persona pescando desde la orilla" width={828} height={1464} style={{objectPosition:'50% 55%'}} sizes="(max-width: 820px) 100vw, 50vw" />
-   <Image src="/img/act-paddle.jpg" alt="Dos personas en paddle board" width={216} height={156} sizes="(max-width: 820px) 100vw, 50vw" />
-   <Image src="/img/act-caballo.jpg" alt="Paseo a caballo" width={218} height={156} sizes="(max-width: 820px) 100vw, 50vw" />
+   <Image src="/img/paddle-presa.jpg" alt="Paddle board en la presa" width={1290} height={1298} sizes="(max-width: 820px) 100vw, 50vw" />
+   <Image src="/img/paseo-caballo.jpg" alt="Paseo a caballo por la finca" width={960} height={1280} sizes="(max-width: 820px) 100vw, 50vw" />
    <Image src="/img/camping-colores.jpg" alt="Casas de campaña de colores frente a la presa" width={960} height={1280} style={{objectPosition:'50% 72%'}} sizes="(max-width: 820px) 100vw, 50vw" />
   </div>
   <div className="sec-head" style={{margin:'0'}}>
@@ -141,7 +141,7 @@ export default function HomePage() {
   <div className="sec-head sec-head--c">
    <p className="fp-eyebrow">Galería</p>
    <h2 className="h-sec" id="galeria-t">Así se vive Finca Paraíso</h2>
-   <p className="lead">Fotos reales de la finca: la presa, el camping, el glamping y las mañanas con café. Toca una foto para verla en grande.</p>
+   <p className="lead">Lo que vas a vivir: la presa, el camping, el glamping y los extras como masajes, paddle y paseos a caballo. Toca una foto para verla en grande.</p>
   </div>
   <Gallery photos={GALLERY} limit={9} />
   <div style={{display:'flex',justifyContent:'center',gap:'12px',flexWrap:'wrap',marginTop:'32px'}}>

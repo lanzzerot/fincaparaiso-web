@@ -71,9 +71,10 @@ export const RULES: [string, string][] = [
 export const PACK = ['Bulto o mochila', 'Foco y abanico portátil', 'Bloqueador solar', 'Repelente', 'Productos de aseo', 'Toalla y sábanas', 'Tenis o crocs', 'Silla de playa', 'Traje de baño', 'Neverita con hielo', 'Snack', 'Medicamentos'];
 
 export const FAQ: [string, string][] = [
-  ['¿Qué días abren?', 'De viernes a domingo y lunes feriados, siempre bajo reserva previa.'],
+  ['¿Qué días abren?', 'De viernes a domingo y lunes feriados, siempre bajo reserva previa. Para grupos de más de 5 personas abrimos cualquier día.'],
   ['¿Con cuánto tiempo debo reservar?', 'De 5 a 3 días antes, a más tardar el jueves. Si es el mismo día, solo si confirmas el pago de inmediato.'],
   ['¿Cómo se paga?', 'Por transferencia a nuestras cuentas a nombre de Indy Pou. Te compartimos los datos por WhatsApp al confirmar disponibilidad.'],
+  ['¿Puedo quedarme más de 2 noches u otros días?', 'Normalmente abrimos de viernes a domingo (hasta 2 noches) y lunes feriados. Para grupos de más de 5 personas abrimos las noches y los días que quieran: elige las noches en el cotizador y te confirmamos por WhatsApp.'],
   ['¿Puedo cancelar?', 'El pago no aplica devolución. Puedes cambiar la fecha si cancelas con 2 días de antelación, y el crédito es válido por 3 meses.'],
   ['¿A qué hora es el check in?', 'Check in y check out a las 3:00 p.m.: 24 horas para disfrutar del Paraíso. Si quieres llegar antes, el early check in cuesta RD$300 por persona. La pasadía es de 9:00 a.m. a 5:00 p.m.'],
   ['¿Qué diferencia hay entre Camping Libre y Sencillo?', 'En Libre traes tu propia casa de acampar. En Sencillo te damos casa de campaña y colchón inflable. Ambos incluyen kayak, pesca, baño en la presa, cocina, BBQ, horno de pizza, fogata, hamacas y dominó.'],
@@ -95,9 +96,9 @@ export const NAV = [
   { href: '/pasadia', label: 'Pasadía' },
   { href: '/comidas', label: 'Comidas' },
   { href: '/actividades', label: 'Actividades' },
+  { href: '/masajes', label: 'Masajes' },
   { href: '/bodas', label: 'Bodas' },
   { href: '/estadia', label: 'Tu estadía' },
-  { href: '/preguntas', label: 'Preguntas' },
   { href: '/contacto', label: 'Contacto' },
 ];
 

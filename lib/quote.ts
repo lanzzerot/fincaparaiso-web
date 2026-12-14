@@ -1,7 +1,7 @@
 import { PRICES, MEAL_PRICE, MEAL_MIN, PASADIA_MEAL_MIN, EARLY_PRICE, MASSAGES, MASSAGE_MIN, money, type Exp, type PlanId, type MassageId } from './site';
 
 export type QuoteState = {
-  exp: Exp; plan: PlanId; n: 1 | 2; ad: number; ni: number; un: number; pe: number; ea: number;
+  exp: Exp; plan: PlanId; n: number; ad: number; ni: number; un: number; pe: number; ea: number;
   meals: boolean; pdMeals: boolean; x: string[]; ms: Partial<Record<MassageId, number>>; date: string;
   name: string; phone: string; note: string;
 };
@@ -14,6 +14,16 @@ export const DEFAULT_QUOTE: QuoteState = {
 export type Row = [string, number | string];
 
 const s = (k: number, one: string, many: string) => `${k} ${k === 1 ? one : many}`;
+
+/** Grupos de más de este número de personas pueden elegir más noches y cualquier día. */
+export const OPEN_GROUP = 5;
+export const MAX_NIGHTS_STD = 2;
+export const MAX_NIGHTS_GROUP = 30;
+export const isOpenGroup = (q: Pick<QuoteState, 'ad' | 'ni'>) => q.ad + q.ni > OPEN_GROUP;
+/** Noches efectivas: hasta 2 (vie–dom), o las que quieran si es grupo de más de 5. */
+export const nightsOf = (q: QuoteState) => Math.max(1, Math.min(q.n, isOpenGroup(q) ? MAX_NIGHTS_GROUP : MAX_NIGHTS_STD));
+/** Precio por n noches: tabla de 1 y 2 noches; desde la 3.ª se suma la diferencia entre 2 y 1 noche (noche adicional). */
+export const priceFor = (t: Record<1 | 2, number>, n: number) => (n <= 2 ? t[n as 1 | 2] : t[2] + (n - 2) * (t[2] - t[1]));
 export const localISO = (d: Date) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 export const parseDate = (v: string) => { const [y, m, d] = v.split('-').map(Number); return new Date(y, m - 1, d); };
 export const fmtDate = (v: string) => parseDate(v).toLocaleDateString('es-DO', { weekday: 'long', day: 'numeric', month: 'long' });
@@ -22,14 +32,15 @@ export function calc(q: QuoteState) {
   const rows: Row[] = [];
   const warn: string[] = [];
   const people = q.ad + q.ni;
-  const n = q.n;
+  const n = nightsOf(q);
+  const open = isOpenGroup(q);
   const P = PRICES[q.plan];
 
   if (P.kind === 'person') {
-    rows.push([`${s(q.ad, 'adulto', 'adultos')} × ${money(P.ad[n])} (${s(n, 'noche', 'noches')})`, q.ad * P.ad[n]]);
-    if (q.ni) rows.push([`${s(q.ni, 'niño', 'niños')} × ${money(P.ni[n])}`, q.ni * P.ni[n]]);
+    rows.push([`${s(q.ad, 'adulto', 'adultos')} × ${money(priceFor(P.ad, n))} (${s(n, 'noche', 'noches')})`, q.ad * priceFor(P.ad, n)]);
+    if (q.ni) rows.push([`${s(q.ni, 'niño', 'niños')} × ${money(priceFor(P.ni, n))}`, q.ni * priceFor(P.ni, n)]);
   } else if (P.kind === 'unit') {
-    rows.push([`${s(q.un, 'glamping', 'glampings')} × ${money(P.unit[n])} (${s(n, 'noche', 'noches')})`, q.un * P.unit[n]]);
+    rows.push([`${s(q.un, 'glamping', 'glampings')} × ${money(priceFor(P.unit, n))} (${s(n, 'noche', 'noches')})`, q.un * priceFor(P.unit, n)]);
     if (people > q.un * P.cap) {
       const need = Math.ceil(people / P.cap);
       warn.push(`${P.name} es para ${P.cap} personas por glamping: con ${people} personas necesitas ${s(need, 'glamping', 'glampings')}.`);
@@ -67,19 +78,23 @@ export function calc(q: QuoteState) {
   if (q.exp === 'glamping' && people > 25) warn.push('El glamping tiene capacidad para 25 personas.');
   if (q.date) {
     const d = parseDate(q.date), dow = d.getDay();
-    if (![5, 6, 0, 1].includes(dow)) warn.push('Abrimos de viernes a domingo y lunes feriados. Elige otra fecha.');
-    else if (dow === 1) warn.push('Los lunes abrimos solo si son feriados.');
-    if (q.exp !== 'pasadia' && q.n === 2 && dow === 0) warn.push('Dos noches desde el domingo solo aplica si el lunes es feriado.');
+    if (!open) {
+      if (![5, 6, 0, 1].includes(dow)) warn.push(`Abrimos de viernes a domingo y lunes feriados. Para otros días, el grupo debe ser de más de ${OPEN_GROUP} personas.`);
+      else if (dow === 1) warn.push('Los lunes abrimos solo si son feriados.');
+      if (q.exp !== 'pasadia' && n === 2 && dow === 0) warn.push('Dos noches desde el domingo solo aplica si el lunes es feriado.');
+    }
     const days = Math.round((d.getTime() - parseDate(localISO(new Date())).getTime()) / 864e5);
     if (days < 0) warn.push('La fecha elegida ya pasó.');
     else if (days < 3) warn.push('Reservamos de 5 a 3 días antes; para fechas cercanas el pago debe confirmarse de inmediato.');
   }
+  if (q.exp !== 'pasadia' && n > 2) warn.push('Más de 2 noches: el precio de cada noche adicional es estimado y te lo confirmamos por WhatsApp.');
+  if (!open && q.n > MAX_NIGHTS_STD && q.exp !== 'pasadia') warn.push(`Más de 2 noches solo para grupos de más de ${OPEN_GROUP} personas; calculamos ${MAX_NIGHTS_STD} noches.`);
   const total = rows.reduce((a, r) => a + (typeof r[1] === 'number' ? r[1] : 0), 0);
   return { P, rows, warn, total, people };
 }
 
 export function title(q: QuoteState) {
-  return PRICES[q.plan].name + (q.exp !== 'pasadia' ? ` · ${s(q.n, 'noche', 'noches')}` : ' · 9:00 a.m. a 5:00 p.m.');
+  return PRICES[q.plan].name + (q.exp !== 'pasadia' ? ` · ${s(nightsOf(q), 'noche', 'noches')}` : ' · 9:00 a.m. a 5:00 p.m.');
 }
 
 export function message(q: QuoteState) {

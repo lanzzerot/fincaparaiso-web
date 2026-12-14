@@ -30,7 +30,7 @@ export default function EstadiaPage() {
  <div className="wrap guide">
   <article className="gcard gcard--wide">
    <h2 className="fp-brush fp-brush--sm">Horarios</h2>
-   <p><strong>Solo bajo reserva previa.</strong> De viernes a domingo y lunes feriados.</p>
+   <p><strong>Solo bajo reserva previa.</strong> De viernes a domingo y lunes feriados. <strong>Grupos de más de 5 personas:</strong> abrimos las noches y los días que quieran.</p>
    <div className="kv">
     <div><b>3:00 p.m.</b><span>Check in y check out: 24 horas para disfrutar del Paraíso</span></div>
     <div><b>9:00 a.m. – 5:00 p.m.</b><span>Pasadía</span></div>

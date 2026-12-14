@@ -42,10 +42,10 @@ export default function ActividadesPage() {
  <div className="wrap">
   <div className="sec-head"><span><span className="fp-badge fp-badge--sun">Con costo extra</span></span><h2 className="h-sec">Para completar el plan</h2><p className="lead">Se reservan aparte; pregunta disponibilidad y precio al cotizar.</p></div>
   <ul className="acts">
-   <li><Image src="/img/act-caballo.jpg" alt="Paseo a caballo" width={218} height={156} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><span><Icon name="herradura" /></span><div>Paseo en caballo<small>Precio a consultar</small></div></div></li>
+   <li><Image src="/img/paseo-caballo.jpg" alt="Paseo a caballo por la finca" width={960} height={1280} style={{objectPosition:'50% 60%'}} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><span><Icon name="herradura" /></span><div>Paseo en caballo<small>Precio a consultar</small></div></div></li>
    <li><Image src="/img/bote-remo-presa.jpg" alt="Paseo en bote de remo por la presa" width={1290} height={1287} style={{objectPosition:'60% 75%'}} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><span><Icon name="bote" /></span><div>Paseo en bote de remo<small>Precio a consultar</small></div></div></li>
-   <li><Image src="/img/act-paddle.jpg" alt="Paddle board en la presa" width={216} height={156} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><span><Icon name="remo" /></span><div>Uso de paddle<small>Precio a consultar</small></div></div></li>
-   <li><Image src="/img/act-masaje.jpg" alt="Camilla de masaje al aire libre" width={226} height={156} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><span><Icon name="spa" /></span><div>Masaje<small>Desde RD$400 · mín. 5 personas</small></div></div></li>
+   <li><Image src="/img/paddle-presa.jpg" alt="Paddle board en la presa" width={1290} height={1298} style={{objectPosition:'50% 55%'}} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><span><Icon name="remo" /></span><div>Uso de paddle<small>Precio a consultar</small></div></div></li>
+   <li><Image src="/img/masaje-carpa.jpg" alt="Masaje al aire libre bajo el toldo" width={960} height={1280} style={{objectPosition:'50% 60%'}} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><span><Icon name="spa" /></span><div>Masaje<small>Desde RD$400 · mín. 5 personas</small></div></div></li>
   </ul>
  </div>
 </section>
@@ -57,7 +57,7 @@ export default function ActividadesPage() {
    <h2 className="h-sec" id="masajes-t">Masajes para tu bienestar</h2>
    <p className="lead">Conecta, relájate, renueva: cuerpo, mente y naturaleza. Masajes al aire libre durante tu estadía o pasadía.</p>
    <div className="fp-note" style={{marginTop:8}}><Icon name="usuarios" /><p><strong>Mínimo {MASSAGE_MIN} personas</strong> por reserva de masajes. Agrégalos en el cotizador y te confirmamos el horario por WhatsApp.</p></div>
-   <div><Link className="fp-btn fp-btn--sun" href="/reservar">Reservar masajes <Icon name="flecha" className="i" /></Link></div>
+   <div><Link className="fp-btn fp-btn--sun" href="/masajes">Ver masajes <Icon name="flecha" className="i" /></Link></div>
   </div>
   <ul className="mlist">
    {MASSAGES.map((m) => (

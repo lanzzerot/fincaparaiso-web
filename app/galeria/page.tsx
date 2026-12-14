@@ -29,10 +29,10 @@ export default function GaleriaPage() {
         <div className="sec-head sec-head--c">
           <p className="crumb crumb--dk"><Link href="/">Inicio</Link> / Galería</p>
           <h1 className="h-display">Galería de Finca Paraíso</h1>
-          <p className="lead">Así se ve la finca: la presa, el camping, el glamping y las mañanas con café. Toca una foto para verla en grande.</p>
+          <p className="lead">Todo lo que hay en la finca: lo incluido, el camping, el glamping y los extras como masajes, paddle, bote de remo y paseos a caballo. Filtra por tema y toca una foto para verla en grande.</p>
           <div className="fp-divider" role="presentation"><Icon name="hoja" className="i" /></div>
         </div>
-        <Gallery photos={GALLERY} />
+        <Gallery photos={GALLERY} filters />
         <div style={{ display: 'flex', justifyContent: 'center', marginTop: 36 }}>
           <Link className="fp-btn fp-btn--sun" href="/reservar">Cotiza tu reserva <Icon name="flecha" className="i" /></Link>
         </div>
