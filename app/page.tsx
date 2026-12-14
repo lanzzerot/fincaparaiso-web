@@ -20,13 +20,13 @@ export default function HomePage() {
     <Link className="fp-btn" href="/camping">Ver planes y precios</Link>
    </div>
    <ul className="hero__facts">
-    <li><Icon name="calendario" className="i" />Viernes a domingo y lunes feriados</li>
+    <li><Icon name="calendario" className="i" />Viernes a domingo y lunes feriados · Grupos de más de 5: cualquier día</li>
     <li><Icon name="ubicacion" className="i" />Jayaco, Bonao</li>
     <li><Icon name="hoja" className="i" />Proyecto ecológico</li>
    </ul>
   </div>
   <div className="hero__pic">
-   <Image src="/img/finca-camping-presa.jpg" alt="Área de camping con casas de campaña, hamacas y ranchos frente a la Presa Rincón, Bonao" width={1280} height={960} sizes="(max-width: 820px) 100vw, 50vw" priority />
+   <Image src="/img/hero-presa-rincon.jpg" alt="Casas de campaña bajo los árboles frente a la Presa Rincón y las montañas de Bonao" width={1200} height={1600} style={{objectPosition:'50% 66%'}} sizes="(max-width: 820px) 100vw, 50vw" priority />
    <p className="hero__stamp">Paraíso a otro nivel<small>Presa Rincón, Bonao · Pasadía RD$800</small></p>
   </div>
  </div>

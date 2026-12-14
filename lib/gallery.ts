@@ -1,5 +1,5 @@
 /** Fotos reales de la finca para la galería (inicio y /galeria). */
-export type Cat = 'camping' | 'glamping' | 'presa' | 'noche' | 'incluido' | 'extras';
+export type Cat = 'camping' | 'glamping' | 'presa' | 'noche' | 'incluido' | 'extras' | 'grupos';
 export type Photo = { src: string; alt: string; w: number; h: number; cat?: Cat[]; extra?: string; href?: string };
 
 export const CATS: { id: Cat | 'todo'; label: string }[] = [
@@ -9,24 +9,32 @@ export const CATS: { id: Cat | 'todo'; label: string }[] = [
   { id: 'camping', label: 'Camping' },
   { id: 'glamping', label: 'Glamping' },
   { id: 'presa', label: 'La presa' },
+  { id: 'grupos', label: 'Grupos y parejas' },
   { id: 'noche', label: 'De noche' },
 ];
 
 export const GALLERY: Photo[] = [
   { src: '/img/finca-camping-presa.jpg', alt: 'Casas de campaña, hamacas y ranchos frente a la presa', w: 1280, h: 960, cat: ['camping'] },
   { src: '/img/masaje-presa.jpg', alt: 'Masaje descontracturante con vista a la presa', w: 960, h: 1280, cat: ['extras'], extra: 'Masaje · desde RD$400', href: '/masajes' },
+  { src: '/img/hero-presa-rincon.jpg', alt: 'Casas de campaña frente a la Presa Rincón y las montañas', w: 1200, h: 1600, cat: ['camping', 'presa'] },
   { src: '/img/camping-noche.jpg', alt: 'El camping de noche con luces junto a la presa', w: 828, h: 640, cat: ['camping', 'noche'] },
   { src: '/img/paddle-presa.jpg', alt: 'Paddle board en la presa', w: 1290, h: 1298, cat: ['extras'], extra: 'Paddle · costo extra', href: '/reservar' },
+  { src: '/img/camping-pareja.jpg', alt: 'Pareja disfrutando frente a su casa de campaña', w: 1280, h: 853, cat: ['camping', 'grupos'] },
   { src: '/img/glamping-principal.jpg', alt: 'Glamping bajo techo de cana con dos camas, sillas rojas y hamaca entre los árboles', w: 896, h: 1195, cat: ['glamping'], extra: 'Glamping · desde RD$5,500', href: '/glamping' },
   { src: '/img/glamping-interior.jpg', alt: 'Interior del glamping con dos camas', w: 960, h: 1280, cat: ['glamping'] },
+  { src: '/img/grupo-letrero.jpg', alt: 'Grupo de amigos en el letrero de Finca Paraíso', w: 960, h: 1102, cat: ['grupos'] },
   { src: '/img/paseo-caballo.jpg', alt: 'Paseo a caballo por la finca', w: 960, h: 1280, cat: ['extras'], extra: 'Paseo a caballo · costo extra', href: '/reservar' },
   { src: '/img/kayak-presa.jpg', alt: 'Paseo en kayak por la presa', w: 960, h: 1280, cat: ['incluido'] },
+  { src: '/img/pesca-ninos.jpg', alt: 'Pescando con los niños en la orilla de la presa', w: 1290, h: 1459, cat: ['incluido', 'grupos'] },
   { src: '/img/amanecer-bote.jpg', alt: 'Amanecer en la presa desde el bote', w: 960, h: 1280, cat: ['presa'] },
   { src: '/img/horno-pizza.jpg', alt: 'Pizza en el horno de leña', w: 960, h: 1280, cat: ['incluido'] },
+  { src: '/img/cocina-lena.jpg', alt: 'Cocinando en la cocina a leña de la finca', w: 900, h: 1600, cat: ['incluido'] },
   { src: '/img/bote-remo-presa.jpg', alt: 'Paseo en bote de remo por la presa', w: 1290, h: 1287, cat: ['extras'], extra: 'Bote de remo · costo extra', href: '/reservar' },
   { src: '/img/relax-presa.jpg', alt: 'Descansando frente a la presa y las montañas', w: 960, h: 1280, cat: ['presa'] },
+  { src: '/img/grupo-brindis.jpg', alt: 'Brindis de un grupo empresarial frente a las montañas', w: 1280, h: 853, cat: ['grupos'] },
   { src: '/img/masaje-toldo.jpg', alt: 'Masaje al aire libre bajo el toldo', w: 960, h: 1280, cat: ['extras'], extra: 'Masaje · desde RD$400', href: '/masajes' },
   { src: '/img/enramada-noche.jpg', alt: 'La enramada iluminada al anochecer', w: 828, h: 622, cat: ['noche'] },
+  { src: '/img/columpios-amigas.jpg', alt: 'Café en los columpios con vista a la presa', w: 1042, h: 1280, cat: ['incluido', 'grupos'] },
   { src: '/img/glamping-la-mansion.jpg', alt: 'Glamping La Mansión: dos camas dentro de la casa de campaña', w: 896, h: 1195, cat: ['glamping'], extra: 'La Mansión · RD$10,000 la noche', href: '/glamping' },
   { src: '/img/presa-contemplando.jpg', alt: 'Contemplando la presa bajo un cielo de nubes', w: 1280, h: 960, cat: ['presa'] },
   { src: '/img/masaje-espalda.jpg', alt: 'Masaje relajante en la grama', w: 960, h: 1280, cat: ['extras'], extra: 'Masaje · desde RD$400', href: '/masajes' },
@@ -45,6 +53,16 @@ export const GALLERY: Photo[] = [
   { src: '/img/camping-colores.jpg', alt: 'Casas de campaña de colores frente al agua', w: 960, h: 1280, cat: ['camping'] },
   { src: '/img/camping-sendero.jpg', alt: 'Sendero entre las casas de campaña y las hamacas', w: 960, h: 1280, cat: ['camping'] },
   { src: '/img/glamping-rancho.jpg', alt: 'Glamping con techo de cana y sillas rojas', w: 1290, h: 1526, cat: ['glamping'] },
+  { src: '/img/kayaks-orilla.jpg', alt: 'Preparando los kayaks en la orilla de la Presa Rincón', w: 960, h: 1280, cat: ['incluido'] },
+  { src: '/img/pesca-pareja.jpg', alt: '¡Pescaron uno! Pesca desde la orilla', w: 771, h: 1034, cat: ['incluido', 'grupos'] },
+  { src: '/img/hamaca-lectura.jpg', alt: 'Leyendo en la hamaca frente a la presa', w: 960, h: 1280, cat: ['incluido'] },
+  { src: '/img/pareja-atardecer.jpg', alt: 'Atardecer en pareja (y con la mascota) a orillas de la presa', w: 828, h: 1076, cat: ['presa', 'grupos'] },
+  { src: '/img/columpio-cafe.jpg', alt: 'Café en el columpio de macramé', w: 828, h: 1078, cat: ['incluido'] },
+  { src: '/img/sillas-presa.jpg', alt: 'Dos sillas frente a la Presa Rincón', w: 960, h: 1280, cat: ['presa', 'grupos'] },
+  { src: '/img/pesca-orilla.jpg', alt: 'Su primera pesca en la Presa Rincón', w: 960, h: 1280, cat: ['incluido'] },
+  { src: '/img/pareja-hamaca.jpg', alt: 'Sesión de fotos en pareja en la hamaca', w: 960, h: 1280, cat: ['grupos'] },
+  { src: '/img/becerro-presa.jpg', alt: 'Paseo entre animales de la finca junto a la presa', w: 1200, h: 1600, cat: ['presa'] },
+  { src: '/img/pesca-atardecer.jpg', alt: 'Pescando al atardecer en la Presa Rincón', w: 1200, h: 1600, cat: ['incluido', 'presa'] },
 ];
 
 /** Bodas y eventos en la finca. */
