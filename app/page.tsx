@@ -87,7 +87,7 @@ export default function HomePage() {
   <div className="sec-head" style={{margin:'0'}}>
    <p className="fp-eyebrow">Actividades</p>
    <h2 className="h-sec">Días de kayak, noches de fogata</h2>
-   <p className="lead">Seis actividades incluidas en el precio y cuatro extras para completar el plan: paseo a caballo, bote de remo, paddle y masaje.</p>
+   <p className="lead">Seis actividades incluidas en el precio y cuatro extras para completar el plan: paseo a caballo, bote de remo, paddle y masajes desde RD$400.</p>
    <div><Link className="fp-btn fp-btn--primary" href="/actividades">Ver todas las actividades <Icon name="flecha" className="i" /></Link></div>
   </div>
  </div>

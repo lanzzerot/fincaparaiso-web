@@ -1,7 +1,7 @@
 'use client';
 import { useEffect, useRef, useState } from 'react';
 import { useSearchParams } from 'next/navigation';
-import { EXTRAS, PLANS, PRICES, SITE, money, waLink, type Exp, type PlanId, type PerUnit } from '@/lib/site';
+import { EXTRAS, MASSAGES, MASSAGE_MIN, MASSAGE_PARTNER, PLANS, PRICES, SITE, money, waLink, type Exp, type PlanId, type PerUnit } from '@/lib/site';
 import { DEFAULT_QUOTE, calc, fmtDate, localISO, message, title, type QuoteState } from '@/lib/quote';
 import { Icon } from './Icon';
 
@@ -115,6 +115,23 @@ export function Quote() {
             {!pd && (
               <div className="ppl"><div><span>Early check in<small>RD$300 por persona</small></span><Stepper k="ea" q={q} set={set} label="persona de early check in" /></div></div>
             )}
+            <div className="fp-field"><span>Masajes con {MASSAGE_PARTNER} <small style={{ display: 'inline' }}>· mínimo {MASSAGE_MIN} personas</small></span>
+              <div className="ppl">
+                {MASSAGES.map((m) => {
+                  const k = q.ms?.[m.id] ?? 0;
+                  const setK = (v: number) => set({ ms: { ...q.ms, [m.id]: Math.max(0, Math.min(99, v)) } });
+                  return (
+                    <div key={m.id}><span>{m.name}<small>{m.minutes} min · {money(m.price)}</small></span>
+                      <div className="fp-stepper">
+                        <button type="button" aria-label={`Quitar masaje ${m.name}`} disabled={k <= 0} onClick={() => setK(k - 1)}>−</button>
+                        <output>{k}</output>
+                        <button type="button" aria-label={`Agregar masaje ${m.name}`} onClick={() => setK(k + 1)}>+</button>
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
             <div className="fp-field"><span>Actividades con costo extra</span>
               <div className="fp-chips">
                 {EXTRAS.map((x) => (

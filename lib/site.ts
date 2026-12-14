@@ -43,8 +43,18 @@ export const EXTRAS = [
   { id: 'Paseo en caballo', label: 'Caballo', icon: 'herradura' },
   { id: 'Bote de remo', label: 'Bote de remo', icon: 'bote' },
   { id: 'Paddle', label: 'Paddle', icon: 'remo' },
-  { id: 'Masaje', label: 'Masaje', icon: 'spa' },
 ] as const;
+
+/* Masajes con Nature Massage (aliado). Mínimo 5 personas por reserva de masajes. */
+export const MASSAGE_PARTNER = 'Nature Massage';
+export const MASSAGE_MIN = 5;
+export const MASSAGES = [
+  { id: 'relajante', name: 'Relajante', label: 'Masaje relajante', minutes: 45, price: 2500 },
+  { id: 'descontracturante', name: 'Descontracturante', label: 'Masaje descontracturante', minutes: 45, price: 3000 },
+  { id: 'descarga', name: 'Descarga muscular superior', label: 'Descarga muscular superior', minutes: 30, price: 2000 },
+  { id: 'facial', name: 'Masaje facial', label: 'Masaje facial', minutes: 15, price: 400 },
+] as const;
+export type MassageId = (typeof MASSAGES)[number]['id'];
 
 export const PACK = ['Bulto o mochila', 'Foco y abanico portátil', 'Bloqueador solar', 'Repelente', 'Productos de aseo', 'Toalla y sábanas', 'Tenis o crocs', 'Silla de playa', 'Traje de baño', 'Neverita con hielo', 'Snack', 'Medicamentos'];
 
@@ -61,6 +71,7 @@ export const FAQ: [string, string][] = [
   ['¿Cómo llego?', 'Enviamos la ubicación al confirmar el pago. Hay 2.5 km de camino no asfaltado: entran todos los vehículos, mejor si es alto, y con mucha lluvia solo 4×4.'],
   ['¿Puedo cocinar?', 'Sí. El camping y la pasadía incluyen la cocina a leña, el BBQ, el horno de pizza y sus utensilios; solo friégalos al terminar. También ofrecemos el Combo de las 3 comidas a RD$1,700 por persona para grupos de 10 o más.'],
   ['¿El área es privada?', 'El camping es un área compartida con otros huéspedes. Si buscas privacidad, el glamping está en un área exclusiva.'],
+  ['¿Ofrecen masajes?', 'Sí, con Nature Massage: Relajante (45 min) RD$2,500, Descontracturante (45 min) RD$3,000, Descarga muscular superior (30 min) RD$2,000 y Masaje facial (15 min) RD$400. Se reservan para un mínimo de 5 personas; agrégalos en el cotizador.'],
   ['¿Hay mosquitos o ranas?', 'Estamos junto a la presa: trae repelente, protector solar y ropa de manga larga. También aparecen ranas; si les tienes fobia, no te recomendamos reservar.'],
 ];
 

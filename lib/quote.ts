@@ -1,14 +1,14 @@
-import { PRICES, MEAL_PRICE, MEAL_MIN, PASADIA_MEAL_MIN, EARLY_PRICE, money, type Exp, type PlanId } from './site';
+import { PRICES, MEAL_PRICE, MEAL_MIN, PASADIA_MEAL_MIN, EARLY_PRICE, MASSAGES, MASSAGE_MIN, money, type Exp, type PlanId, type MassageId } from './site';
 
 export type QuoteState = {
   exp: Exp; plan: PlanId; n: 1 | 2; ad: number; ni: number; un: number; pe: number; ea: number;
-  meals: boolean; pdMeals: boolean; x: string[]; date: string;
+  meals: boolean; pdMeals: boolean; x: string[]; ms: Partial<Record<MassageId, number>>; date: string;
   name: string; phone: string; note: string;
 };
 
 export const DEFAULT_QUOTE: QuoteState = {
   exp: 'camping', plan: 'camping-sencillo', n: 1, ad: 2, ni: 0, un: 1, pe: 0, ea: 0,
-  meals: false, pdMeals: false, x: [], date: '', name: '', phone: '', note: '',
+  meals: false, pdMeals: false, x: [], ms: {}, date: '', name: '', phone: '', note: '',
 };
 
 export type Row = [string, number | string];
@@ -49,6 +49,12 @@ export function calc(q: QuoteState) {
   }
   const ea = Math.min(q.ea, people);
   if (q.exp !== 'pasadia' && ea) rows.push([`Early check in × ${ea}`, ea * EARLY_PRICE]);
+  let massages = 0;
+  for (const m of MASSAGES) {
+    const k = q.ms?.[m.id] ?? 0;
+    if (k) { rows.push([`${k} × ${m.label} (${m.minutes} min)`, k * m.price]); massages += k; }
+  }
+  if (massages > 0 && massages < MASSAGE_MIN) warn.push(`Los masajes se reservan para un mínimo de ${MASSAGE_MIN} personas (llevas ${massages}).`);
   if (q.x.length) rows.push([q.x.join(', '), 'A cotizar']);
   if (q.pe) {
     rows.push([s(q.pe, 'mascota', 'mascotas'), 'Sin costo']);

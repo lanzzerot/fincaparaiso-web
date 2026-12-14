@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { SITE, PRICES, money } from './site';
+import { SITE, PRICES, MASSAGES, MASSAGE_PARTNER, money } from './site';
 
 /** URL pública del sitio. En Vercel se toma del dominio de producción si no se define NEXT_PUBLIC_SITE_URL. */
 export const SITE_URL = (
@@ -34,7 +34,8 @@ export function businessJsonLd() {
     const unit = p.kind === 'unit' ? 'por rancho, 1 noche' : p.kind === 'person' ? 'por adulto, 1 noche' : 'por adulto';
     return { '@type': 'Offer', name: p.name, description: `${p.name}: ${money(price)} ${unit}`, price, priceCurrency: 'DOP', availability: 'https://schema.org/InStock', url: `${SITE_URL}/reservar` };
   });
-  const amenities = ['Paseo en kayak', 'Baño en la presa', 'Derecho a pesca', 'Fogata', 'Hamacas y columpios', 'Cocina a leña', 'BBQ y horno de pizza', 'Baños y duchas', 'Parqueo privado', 'Dominó y juegos de mesa'];
+  offers.push(...MASSAGES.map((m) => ({ '@type': 'Offer', name: `${m.label} (${m.minutes} min)`, description: `Masaje con ${MASSAGE_PARTNER}, mínimo 5 personas: ${money(m.price)}`, price: m.price, priceCurrency: 'DOP', availability: 'https://schema.org/InStock', url: `${SITE_URL}/actividades#masajes` })));
+  const amenities = ['Paseo en kayak', 'Baño en la presa', 'Derecho a pesca', 'Fogata', 'Hamacas y columpios', 'Cocina a leña', 'BBQ y horno de pizza', 'Baños y duchas', 'Parqueo privado', 'Dominó y juegos de mesa', 'Masajes'];
   return [
     {
       '@context': 'https://schema.org',
