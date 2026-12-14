@@ -27,7 +27,7 @@ export default function GlampingPage() {
 </section>
 <section className="band">
  <div className="wrap">
-  <div className="sec-head sec-head--c"><h2 className="h-sec">Escoge tu glamping</h2><p className="lead">Precio por glamping, no por persona.</p></div>
+  <div className="sec-head sec-head--c"><h2 className="h-sec">Escoge tu glamping</h2><p className="lead">Precio por glamping, no por persona. Tenemos dos: La Casita (hasta 2) y La Mansión (hasta 4); para 6 personas, reserva los dos.</p></div>
   <div className="plans">
    <article className="fp-plan">
     <div className="fp-plan__media"><Image src="/img/glamping-la-casita.jpg" alt="Glamping La Casita con casa de campaña y dos sillas rojas" width={720} height={1280} style={{objectPosition:'50% 72%'}} sizes="(max-width: 820px) 100vw, 50vw" /></div>

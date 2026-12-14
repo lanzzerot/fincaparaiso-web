@@ -7,7 +7,7 @@ import { Icon } from '@/components/Icon';
 import { MASSAGES, MASSAGE_MIN, MASSAGE_PARTNER, money } from '@/lib/site';
 
 
-export const metadata: Metadata = pageMeta({ title: 'Actividades: kayak, pesca y fogata', description: 'Kayak, pesca, fogata, baño en la presa, hamacas y dominó incluidos. Paseo a caballo, bote de remo, paddle y masajes con Nature Massage desde RD$400.', path: '/actividades' });
+export const metadata: Metadata = pageMeta({ title: 'Actividades: kayak, pesca y fogata', description: 'Kayak, pesca, fogata, baño en la presa, hamacas y dominó incluidos. Bote de remo y caballo RD$250, paddle RD$400 y masajes con Nature Massage desde RD$400.', path: '/actividades' });
 
 export default function ActividadesPage() {
   return (
@@ -40,12 +40,12 @@ export default function ActividadesPage() {
 </section>
 <section className="band band--sunk">
  <div className="wrap">
-  <div className="sec-head"><span><span className="fp-badge fp-badge--sun">Con costo extra</span></span><h2 className="h-sec">Para completar el plan</h2><p className="lead">Se reservan aparte; pregunta disponibilidad y precio al cotizar.</p></div>
+  <div className="sec-head"><span><span className="fp-badge fp-badge--sun">Con costo extra</span></span><h2 className="h-sec">Para completar el plan</h2><p className="lead">Agrégalas en el cotizador por persona. Grupos de 20 personas en adelante tienen 10% de descuento, y desde 30 personas, 10% más 2 staff gratis.</p></div>
   <ul className="acts">
-   <li><Image src="/img/paseo-caballo.jpg" alt="Paseo a caballo por la finca" width={960} height={1280} style={{objectPosition:'50% 60%'}} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><span><Icon name="herradura" /></span><div>Paseo en caballo<small>Precio a consultar</small></div></div></li>
-   <li><Image src="/img/bote-remo-presa.jpg" alt="Paseo en bote de remo por la presa" width={1290} height={1287} style={{objectPosition:'60% 75%'}} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><span><Icon name="bote" /></span><div>Paseo en bote de remo<small>Precio a consultar</small></div></div></li>
-   <li><Image src="/img/paddle-presa.jpg" alt="Paddle board en la presa" width={1290} height={1298} style={{objectPosition:'50% 55%'}} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><span><Icon name="remo" /></span><div>Uso de paddle<small>Precio a consultar</small></div></div></li>
-   <li><Image src="/img/masaje-carpa.jpg" alt="Masaje al aire libre bajo el toldo" width={960} height={1280} style={{objectPosition:'50% 60%'}} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><span><Icon name="spa" /></span><div>Masaje<small>Desde RD$400 · mín. 5 personas</small></div></div></li>
+   <li><Image src="/img/paseo-caballo.jpg" alt="Paseo a caballo por la finca" width={960} height={1280} style={{objectPosition:'50% 60%'}} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><span><Icon name="herradura" /></span><div>Paseo a caballo<small>RD$250 p/p · 20 min · 1 caballo</small></div></div></li>
+   <li><Image src="/img/bote-remo-presa.jpg" alt="Paseo en bote de remo por la presa" width={1290} height={1287} style={{objectPosition:'60% 75%'}} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><span><Icon name="bote" /></span><div>Paseo en bote de remo<small>RD$250 p/p · 20 min · hasta 4 por bote</small></div></div></li>
+   <li><Image src="/img/paddle-presa.jpg" alt="Paddle board en la presa" width={1290} height={1298} style={{objectPosition:'50% 55%'}} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><span><Icon name="remo" /></span><div>Paddle<small>RD$400 p/p · 40 min · 2 disponibles</small></div></div></li>
+   <li><Image src="/img/masaje-carpa.jpg" alt="Masaje al aire libre en la finca" width={960} height={1280} style={{objectPosition:'50% 60%'}} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><span><Icon name="spa" /></span><div>Masaje<small>Desde RD$400 · mín. 5 personas</small></div></div></li>
   </ul>
  </div>
 </section>

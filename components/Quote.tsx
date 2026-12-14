@@ -1,20 +1,20 @@
 'use client';
 import { useEffect, useRef, useState } from 'react';
 import { useSearchParams } from 'next/navigation';
-import { EXTRAS, MASSAGES, MASSAGE_MIN, MASSAGE_PARTNER, PLANS, PRICES, SITE, money, waLink, type Exp, type PlanId, type PerUnit } from '@/lib/site';
+import { EXTRAS, GROUP_DISCOUNT, MASSAGES, MASSAGE_MIN, MASSAGE_PARTNER, PLANS, PRICES, SITE, money, waLink, type Exp, type PlanId, type PerUnit } from '@/lib/site';
 import { DEFAULT_QUOTE, MAX_NIGHTS_GROUP, OPEN_GROUP, calc, fmtDate, isOpenGroup, localISO, message, nightsOf, title, type QuoteState } from '@/lib/quote';
 import { Icon } from './Icon';
 
 const KEY = 'fp-quote';
-type Num = 'ad' | 'ni' | 'un' | 'pe' | 'ea';
+type Num = 'ad' | 'ni' | 'pe' | 'ea';
 
-function Stepper({ k, q, set, label }: { k: Num; q: QuoteState; set: (p: Partial<QuoteState>) => void; label: string }) {
-  const min = k === 'ad' || k === 'un' ? 1 : 0;
+function Stepper({ k, q, set, label, max = 99 }: { k: Num; q: QuoteState; set: (p: Partial<QuoteState>) => void; label: string; max?: number }) {
+  const min = k === 'ad' ? 1 : 0;
   return (
     <div className="fp-stepper">
       <button type="button" aria-label={`Quitar ${label}`} disabled={q[k] <= min} onClick={() => set({ [k]: Math.max(min, q[k] - 1) } as Partial<QuoteState>)}>−</button>
       <output>{q[k]}</output>
-      <button type="button" aria-label={`Agregar ${label}`} onClick={() => set({ [k]: Math.min(99, q[k] + 1) } as Partial<QuoteState>)}>+</button>
+      <button type="button" aria-label={`Agregar ${label}`} disabled={q[k] >= max} onClick={() => set({ [k]: Math.min(max, q[k] + 1) } as Partial<QuoteState>)}>+</button>
     </div>
   );
 }
@@ -47,6 +47,10 @@ export function Quote() {
   const c = calc(q);
   const pd = q.exp === 'pasadia', gl = q.exp === 'glamping';
   const plan = PLANS[q.exp].find((x) => x[0] === q.plan);
+  const cap = gl && PRICES[q.plan].kind === 'unit' ? (PRICES[q.plan] as PerUnit).cap : 99;
+  useEffect(() => {
+    if (q.ad + q.ni > cap) { const ni = Math.max(0, Math.min(q.ni, cap - 1)); setQ((p) => ({ ...p, ni, ad: Math.max(1, cap - ni) })); }
+  }, [cap, q.ad, q.ni]);
   const msg = message(q);
 
   const flash = (t: string) => { setToast(t); window.setTimeout(() => setToast(''), 2200); };
@@ -106,11 +110,8 @@ export function Quote() {
           <fieldset>
             <legend><b>4</b>¿Cuántos van?</legend>
             <div className="ppl">
-              <div><span>Adultos</span><Stepper k="ad" q={q} set={set} label="adulto" /></div>
-              <div><span>Niños</span><Stepper k="ni" q={q} set={set} label="niño" /></div>
-              {gl && PRICES[q.plan].kind === 'unit' && (
-                <div><span>Glampings<small>Para {(PRICES[q.plan] as PerUnit).cap} personas c/u</small></span><Stepper k="un" q={q} set={set} label="glamping" /></div>
-              )}
+              <div><span>Adultos{cap < 99 && <small>Máximo {cap} personas en total</small>}</span><Stepper k="ad" q={q} set={set} label="adulto" max={cap - q.ni} /></div>
+              <div><span>Niños</span><Stepper k="ni" q={q} set={set} label="niño" max={cap - q.ad} /></div>
               <div><span>Mascotas<small>Máx. 2 por grupo de 8</small></span><Stepper k="pe" q={q} set={set} label="mascota" /></div>
             </div>
           </fieldset>
@@ -142,13 +143,23 @@ export function Quote() {
                 })}
               </div>
             </div>
-            <div className="fp-field"><span>Actividades con costo extra</span>
-              <div className="fp-chips">
-                {EXTRAS.map((x) => (
-                  <button key={x.id} type="button" className="fp-chip" aria-pressed={q.x.includes(x.id)} onClick={() => set({ x: q.x.includes(x.id) ? q.x.filter((y) => y !== x.id) : [...q.x, x.id] })}><Icon name={x.icon} />{x.label}</button>
-                ))}
+            <div className="fp-field"><span>Actividades con costo extra <small style={{ display: 'inline' }}>· cantidad de personas</small></span>
+              <div className="ppl">
+                {EXTRAS.map((x) => {
+                  const k = q.ac?.[x.id] ?? 0;
+                  const setK = (v: number) => set({ ac: { ...q.ac, [x.id]: Math.max(0, Math.min(99, v)) } });
+                  return (
+                    <div key={x.id}><span>{x.label}<small>{money(x.price)} p/p · {x.minutes} min · {x.note}</small></span>
+                      <div className="fp-stepper">
+                        <button type="button" aria-label={`Quitar ${x.label}`} disabled={k <= 0} onClick={() => setK(k - 1)}>−</button>
+                        <output>{k}</output>
+                        <button type="button" aria-label={`Agregar ${x.label}`} onClick={() => setK(k + 1)}>+</button>
+                      </div>
+                    </div>
+                  );
+                })}
               </div>
-              <small>Se cotizan aparte por WhatsApp.</small>
+              <small>Grupos de {GROUP_DISCOUNT.min}+ personas: {GROUP_DISCOUNT.pct}% de descuento. Desde {GROUP_DISCOUNT.staffMin}: {GROUP_DISCOUNT.pct}% + {GROUP_DISCOUNT.staffFree} staff gratis.</small>
             </div>
           </fieldset>
 

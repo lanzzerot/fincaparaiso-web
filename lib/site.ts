@@ -13,7 +13,7 @@ export const SITE = {
 };
 
 export type Exp = 'camping' | 'glamping' | 'pasadia';
-export type PlanId = 'camping-libre' | 'camping-sencillo' | 'glamping-casita' | 'glamping-mansion' | 'pasadia';
+export type PlanId = 'camping-libre' | 'camping-sencillo' | 'glamping-casita' | 'glamping-mansion' | 'glamping-ambos' | 'pasadia';
 
 export type PerPerson = { kind: 'person'; exp: Exp; name: string; ad: Record<1 | 2, number>; ni: Record<1 | 2, number> };
 export type PerUnit = { kind: 'unit'; exp: Exp; name: string; unit: Record<1 | 2, number>; cap: number };
@@ -25,12 +25,13 @@ export const PRICES: Record<PlanId, Price> = {
   'camping-sencillo': { kind: 'person', exp: 'camping', name: 'Camping Sencillo', ad: { 1: 2000, 2: 3500 }, ni: { 1: 1500, 2: 2625 } },
   'glamping-casita': { kind: 'unit', exp: 'glamping', name: 'Glamping La Casita', unit: { 1: 5500, 2: 10500 }, cap: 2 },
   'glamping-mansion': { kind: 'unit', exp: 'glamping', name: 'Glamping La Mansión', unit: { 1: 10000, 2: 17000 }, cap: 4 },
+  'glamping-ambos': { kind: 'unit', exp: 'glamping', name: 'Glamping La Casita + La Mansión', unit: { 1: 15500, 2: 27500 }, cap: 6 },
   pasadia: { kind: 'day', exp: 'pasadia', name: 'Pasadía', ad: 800, ni: 800 },
 };
 
 export const PLANS: Record<Exp, [PlanId, string, string][]> = {
   camping: [['camping-libre', 'Libre', 'Traes tu casa de acampar'], ['camping-sencillo', 'Sencillo', 'Casa de campaña y colchón incluidos']],
-  glamping: [['glamping-casita', 'La Casita', 'Glamping para 2'], ['glamping-mansion', 'La Mansión', 'Glamping para 4']],
+  glamping: [['glamping-casita', 'La Casita', 'Glamping para 2'], ['glamping-mansion', 'La Mansión', 'Glamping para 4'], ['glamping-ambos', 'Los dos', 'La Casita + La Mansión, hasta 6 personas']],
   pasadia: [['pasadia', 'Pasadía', '9:00 a.m. a 5:00 p.m.']],
 };
 
@@ -39,11 +40,16 @@ export const MEAL_MIN = 10;
 export const PASADIA_MEAL_MIN = 15;
 export const EARLY_PRICE = 300;
 
+/* Actividades con costo extra (precio por persona por vuelta) */
 export const EXTRAS = [
-  { id: 'Paseo en caballo', label: 'Caballo', icon: 'herradura' },
-  { id: 'Bote de remo', label: 'Bote de remo', icon: 'bote' },
-  { id: 'Paddle', label: 'Paddle', icon: 'remo' },
+  { id: 'bote', label: 'Paseo en bote de remo', icon: 'bote', price: 250, minutes: 20, note: 'Hasta 4 personas por bote' },
+  { id: 'caballo', label: 'Paseo a caballo', icon: 'herradura', price: 250, minutes: 20, note: '1 caballo disponible' },
+  { id: 'paddle', label: 'Paddle', icon: 'remo', price: 400, minutes: 40, note: '2 paddles disponibles' },
 ] as const;
+export type ExtraId = (typeof EXTRAS)[number]['id'];
+
+/* Descuentos por grupo (sobre la estadía; no aplica a masajes) */
+export const GROUP_DISCOUNT = { min: 20, pct: 10, staffMin: 30, staffFree: 2 };
 
 /* Masajes con Nature Massage (aliado). Mínimo 5 personas por reserva de masajes. */
 export const MASSAGE_PARTNER = 'Nature Massage';
@@ -81,6 +87,8 @@ export const FAQ: [string, string][] = [
   ['¿Con cuánto tiempo debo reservar?', 'De 5 a 3 días antes, a más tardar el jueves. Si es el mismo día, solo si confirmas el pago de inmediato.'],
   ['¿Cómo se paga?', 'Por transferencia a nuestras cuentas a nombre de Indy Pou. Te compartimos los datos por WhatsApp al confirmar disponibilidad.'],
   ['¿Puedo quedarme más de 2 noches u otros días?', 'Normalmente abrimos de viernes a domingo (hasta 2 noches) y lunes feriados. Para grupos de más de 5 personas abrimos las noches y los días que quieran: elige las noches en el cotizador y te confirmamos por WhatsApp.'],
+  ['¿Tienen descuentos para grupos?', 'Sí. Grupos de 20 personas en adelante tienen 10% de descuento. A partir de 30 personas, 10% de descuento y 2 staff gratis. El cotizador lo aplica solo.'],
+  ['¿Cuánto cuestan el bote, el caballo y el paddle?', 'Paseo en bote de remo RD$250 por persona (20 min, hasta 4 por bote), paseo a caballo RD$250 por persona (20 min, 1 caballo) y paddle RD$400 por persona (40 min, 2 disponibles).'],
   ['¿Puedo cancelar?', 'El pago no aplica devolución. Puedes cambiar la fecha si cancelas con 2 días de antelación, y el crédito es válido por 3 meses.'],
   ['¿A qué hora es el check in?', 'Check in y check out a las 3:00 p.m.: 24 horas para disfrutar del Paraíso. Si quieres llegar antes, el early check in cuesta RD$300 por persona. La pasadía es de 9:00 a.m. a 5:00 p.m.'],
   ['¿Qué diferencia hay entre Camping Libre y Sencillo?', 'En Libre traes tu propia casa de acampar. En Sencillo te damos casa de campaña y colchón inflable. Ambos incluyen kayak, pesca, baño en la presa, cocina, BBQ, horno de pizza, fogata, hamacas y dominó.'],
@@ -108,5 +116,5 @@ export const NAV = [
   { href: '/contacto', label: 'Contacto' },
 ];
 
-export const money = (n: number) => 'RD$' + Math.round(n).toLocaleString('en-US');
+export const money = (n: number) => (n < 0 ? '−' : '') + 'RD$' + Math.round(Math.abs(n)).toLocaleString('en-US');
 export const waLink = (text: string) => `https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(text)}`;

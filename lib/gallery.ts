@@ -38,7 +38,7 @@ export const GALLERY: Photo[] = [
   { src: '/img/relax-presa.jpg', alt: 'Descansando frente a la presa y las montañas', w: 960, h: 1280, cat: ['presa'] },
   { src: '/img/grupo-brindis.jpg', alt: 'Brindis de un grupo empresarial frente a las montañas', w: 1280, h: 853, cat: ['grupos'] },
   { src: '/img/sendero-presa.jpg', alt: 'Sendero hacia la presa y el área de sombra', w: 828, h: 1078, cat: ['presa'] },
-  { src: '/img/masaje-toldo.jpg', alt: 'Masaje al aire libre bajo el toldo', w: 960, h: 1280, cat: ['extras'], extra: 'Masaje · desde RD$400', href: '/masajes' },
+  { src: '/img/masaje-toldo.jpg', alt: 'Masaje al aire libre', w: 960, h: 1280, cat: ['extras'], extra: 'Masaje · desde RD$400', href: '/masajes' },
   { src: '/img/enramada-noche.jpg', alt: 'La enramada iluminada al anochecer', w: 828, h: 622, cat: ['noche'] },
   { src: '/img/columpios-amigas.jpg', alt: 'Café en los columpios con vista a la presa', w: 1042, h: 1280, cat: ['incluido', 'grupos'] },
   { src: '/img/kayak-celebra.jpg', alt: 'Kayak frente a las montañas de Bonao', w: 960, h: 1280, cat: ['incluido'] },

@@ -22,7 +22,7 @@ export default function ComidasPage() {
    <p className="lead">Comida a leña servida tipo buffet: cena del primer día, desayuno y almuerzo del segundo día.</p>
    <div className="chips"><span className="fp-badge fp-badge--sun">RD$1,700 por persona</span><span className="fp-badge"><Icon name="usuarios" />Mínimo grupos de 10</span></div>
   </div>
-  <Image src="/img/comida-almuerzo.jpg" alt="Moro de habichuela, pescado frito y ensalada verde" width={568} height={190} sizes="(max-width: 820px) 100vw, 50vw" priority />
+  <Image src="/img/cocina-lena.jpg" alt="Cocinando a leña en la cocina de la finca" width={900} height={1600} style={{objectPosition:'50% 55%'}} sizes="(max-width: 820px) 100vw, 50vw" priority />
  </div>
 </section>
 <section className="band">
