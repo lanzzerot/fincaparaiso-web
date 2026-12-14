@@ -34,6 +34,8 @@ export function calc(q: QuoteState) {
       const need = Math.ceil(people / P.cap);
       warn.push(`${P.name} es para ${P.cap} personas por glamping: con ${people} personas necesitas ${s(need, 'glamping', 'glampings')}.`);
     }
+  } else if (P.ad === P.ni) {
+    rows.push([`${s(people, 'persona', 'personas')} × ${money(P.ad)}`, people * P.ad]);
   } else {
     rows.push([`${s(q.ad, 'adulto', 'adultos')} × ${money(P.ad)}`, q.ad * P.ad]);
     if (q.ni) rows.push([`${s(q.ni, 'niño', 'niños')} × ${money(P.ni)}`, q.ni * P.ni]);

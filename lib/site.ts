@@ -25,7 +25,7 @@ export const PRICES: Record<PlanId, Price> = {
   'camping-sencillo': { kind: 'person', exp: 'camping', name: 'Camping Sencillo', ad: { 1: 2000, 2: 3500 }, ni: { 1: 1500, 2: 2625 } },
   'glamping-casita': { kind: 'unit', exp: 'glamping', name: 'Glamping La Casita', unit: { 1: 5500, 2: 10500 }, cap: 2 },
   'glamping-mansion': { kind: 'unit', exp: 'glamping', name: 'Glamping La Mansión', unit: { 1: 10000, 2: 17000 }, cap: 4 },
-  pasadia: { kind: 'day', exp: 'pasadia', name: 'Pasadía', ad: 800, ni: 600 },
+  pasadia: { kind: 'day', exp: 'pasadia', name: 'Pasadía', ad: 800, ni: 800 },
 };
 
 export const PLANS: Record<Exp, [PlanId, string, string][]> = {

@@ -6,7 +6,7 @@ import Link from 'next/link';
 import { Icon } from '@/components/Icon';
 
 
-export const metadata: Metadata = pageMeta({ title: 'Pasadía junto a la presa', description: 'Pasadía en Finca Paraíso de 9:00 a.m. a 5:00 p.m.: kayak, pesca, baño en la presa, hamacas y cocina. RD$800 adulto, RD$600 niño.', path: '/pasadia' });
+export const metadata: Metadata = pageMeta({ title: 'Pasadía junto a la presa', description: 'Pasadía en Finca Paraíso de 9:00 a.m. a 5:00 p.m.: kayak, pesca, baño en la presa, hamacas y cocina. RD$800 por persona.', path: '/pasadia' });
 
 export default function PasadiaPage() {
   return (
@@ -45,8 +45,7 @@ export default function PasadiaPage() {
   </div>
   <aside className="pd__card" aria-label="Precio de pasadía">
    <h3 className="fp-plan__name">Precio</h3>
-   <div className="pd__row"><span>Adulto</span><strong>RD$800</strong></div>
-   <div className="pd__row"><span>Niño</span><strong>RD$600</strong></div>
+   <div className="pd__row"><span>Por persona</span><strong>RD$800</strong></div>
    <p className="small">Horario 9:00 a.m. a 5:00 p.m. Solo bajo reserva previa.</p>
    <Link className="fp-btn fp-btn--sun fp-btn--block" href="/reservar?plan=pasadia">Cotizar mi pasadía</Link>
   </aside>

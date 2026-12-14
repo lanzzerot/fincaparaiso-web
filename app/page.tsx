@@ -26,7 +26,7 @@ export default function HomePage() {
   </div>
   <div className="hero__pic">
    <Image src="/img/finca-camping-presa.jpg" alt="Área de camping con casas de campaña, hamacas y ranchos frente a la presa" width={1280} height={960} sizes="(max-width: 820px) 100vw, 50vw" priority />
-   <p className="hero__stamp">Paraíso a otro nivel<small>Desde RD$600 la pasadía</small></p>
+   <p className="hero__stamp">Paraíso a otro nivel<small>Pasadía RD$800 por persona</small></p>
   </div>
  </div>
  <svg className="hero__land" viewBox="0 0 1440 130" preserveAspectRatio="none" aria-hidden="true">
@@ -46,7 +46,7 @@ export default function HomePage() {
   <div className="exp">
    <Link href="/camping"><Image src="/img/camping-orilla.jpg" alt="Casas de campaña en la grama a la orilla de la presa al atardecer" width={960} height={1280} style={{objectPosition:'50% 65%'}} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><p className="fp-eyebrow">Etapa 1 · hasta 80 personas</p><h3>Camping</h3><p>Trae tu casa de acampar o te la tenemos lista con colchón inflable. Acceso a todo: kayak, baño en la presa, cocina a leña.</p><p className="p">desde <strong>RD$1,000</strong> por adulto</p><span className="go">Ver planes <Icon name="flecha" className="i" /></span></div></Link>
    <Link href="/glamping"><Image src="/img/glamping-la-casita.jpg" alt="Glamping de techo de cana con casa de campaña y sillas rojas" width={720} height={1280} style={{objectPosition:'50% 72%'}} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><p className="fp-eyebrow">Etapa 2 · área exclusiva</p><h3>Glamping</h3><p>Glamping privado con cama, sábanas y toallas, baño y ducha propios, cocina a gas y fogata.</p><p className="p">desde <strong>RD$5,500</strong> la noche</p><span className="go">Ver glamping <Icon name="flecha" className="i" /></span></div></Link>
-   <Link href="/pasadia"><Image src="/img/presa-amanecer.jpg" alt="Vista panorámica de la presa rodeada de montañas" width={960} height={1280} style={{objectPosition:'50% 55%'}} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><p className="fp-eyebrow">De 9:00 a.m. a 5:00 p.m.</p><h3>Pasadía</h3><p>Un día completo de kayak, pesca, hamacas, dominó y baño en la presa, con parqueo privado.</p><p className="p">desde <strong>RD$600</strong> por niño</p><span className="go">Ver detalles <Icon name="flecha" className="i" /></span></div></Link>
+   <Link href="/pasadia"><Image src="/img/presa-amanecer.jpg" alt="Vista panorámica de la presa rodeada de montañas" width={960} height={1280} style={{objectPosition:'50% 55%'}} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><p className="fp-eyebrow">De 9:00 a.m. a 5:00 p.m.</p><h3>Pasadía</h3><p>Un día completo de kayak, pesca, hamacas, dominó y baño en la presa, con parqueo privado.</p><p className="p"><strong>RD$800</strong> por persona</p><span className="go">Ver detalles <Icon name="flecha" className="i" /></span></div></Link>
   </div>
  </div>
 </section>

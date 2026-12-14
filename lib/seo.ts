@@ -48,7 +48,7 @@ export function businessJsonLd() {
       logo: `${SITE_URL}/img/logo.svg`,
       image: [`${SITE_URL}/opengraph-image.jpg`, `${SITE_URL}/img/finca-camping-presa.jpg`, `${SITE_URL}/img/glamping-la-casita.jpg`, `${SITE_URL}/img/glamping-la-mansion.jpg`, `${SITE_URL}/img/relax-presa.jpg`, `${SITE_URL}/img/kayak-presa.jpg`],
       telephone: PHONE,
-      priceRange: 'RD$600 – RD$17,000',
+      priceRange: 'RD$400 – RD$17,000',
       currenciesAccepted: 'DOP',
       paymentAccepted: 'Transferencia bancaria',
       petsAllowed: true,
