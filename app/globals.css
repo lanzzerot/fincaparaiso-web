@@ -1,5 +1,5 @@
 /* Finca Paraíso — tokens (solo modo claro) */
-:root,:root[data-theme=dark],:root[data-theme=light]{color-scheme:light only;--paper:#F7F2E6;--paper-raised:#FFFCF5;--paper-sunk:#EFE7D5;--line:#E2D6BC;--ink:#2A2A22;--ink-muted:#5F5A4C;--forest:#2D5A32;--forest-deep:#1E3D23;--on-forest:#FFFCF5;--leaf:#1D9B44;--leaf-ink:#1E7A3A;--lake:#27AAE1;--lake-ink:#136E99;--sun:#FFC107;--sun-deep:#FFA000;--on-sun:#1E3D23;--earth:#725F49;--gold:#9C7A3C;--gold-soft:#EBDDBC;--alert:#A33B2A;--focus:#136E99;--shadow-card:0 1px 2px rgba(42,42,34,.06), 0 8px 24px rgba(42,42,34,.08);--shadow-lift:0 12px 32px rgba(30,61,35,.18);--space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-6:24px;--space-8:32px;--space-12:48px;--space-16:64px;--space-24:96px;--radius-sm:6px;--radius-md:12px;--radius-lg:20px;--radius-pill:999px;--font-display:Marcellus, "Cormorant Garamond", Georgia, serif;--font-script:"Kaushan Script", "Brush Script MT", cursive;--font-sans:Montserrat, "Segoe UI", system-ui, sans-serif}
+:root,:root[data-theme=dark],:root[data-theme=light]{color-scheme:light only;--paper:#F7F2E6;--paper-raised:#FFFCF5;--paper-sunk:#EFE7D5;--line:#E2D6BC;--ink:#2A2A22;--ink-muted:#5F5A4C;--forest:#2D5A32;--forest-deep:#1E3D23;--on-forest:#FFFCF5;--leaf:#1D9B44;--leaf-ink:#1E7A3A;--lake:#27AAE1;--lake-ink:#136E99;--sun:#FFC107;--sun-deep:#FFA000;--on-sun:#1E3D23;--earth:#725F49;--gold:#9C7A3C;--gold-soft:#EBDDBC;--alert:#A33B2A;--focus:#136E99;--shadow-card:0 1px 2px rgba(42,42,34,.06), 0 8px 24px rgba(42,42,34,.08);--shadow-lift:0 12px 32px rgba(30,61,35,.18);--space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-6:24px;--space-8:32px;--space-12:48px;--space-16:64px;--space-24:96px;--radius-sm:6px;--radius-md:12px;--radius-lg:20px;--radius-pill:999px;--font-display:var(--ff-display), Georgia, serif;--font-script:var(--ff-script), "Brush Script MT", cursive;--font-sans:var(--ff-sans), "Segoe UI", system-ui, sans-serif}
 
 /* Base */
 
@@ -7,7 +7,9 @@
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:88px;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 var(--font-sans);overflow-x:clip}
-img{max-width:100%;display:block}
+img{max-width:100%;height:auto;display:block}
+.skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--forest);color:var(--on-forest);padding:10px 16px;border-radius:var(--radius-sm);font-weight:600}
+.skip:focus{top:12px}
 a{color:var(--leaf-ink)}
 h1,h2,h3{margin:0}
 p{margin:0}
@@ -196,7 +198,8 @@ p{margin:0}
 @media (max-width:520px){.steps{grid-template-columns:1fr}}
 .page-hero{position:relative;background:var(--forest-deep);color:#F2EDE0;overflow:hidden}
 .page-hero__in{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;padding-block:clamp(40px,6vw,72px)}
-.page-hero h1{font:400 clamp(36px,5vw,58px)/1.05 var(--font-display);color:#FFFCF5;text-wrap:balance;margin:10px 0 14px}
+.page-hero h1{font:400 clamp(34px,4.6vw,54px)/1.06 var(--font-display);color:#FFFCF5;text-wrap:balance;margin:8px 0 14px}
+.page-hero .crumb{margin-bottom:14px}
 .page-hero .lead{color:#D9D3C2}
 .page-hero .fp-eyebrow{color:var(--sun)}
 .page-hero img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:var(--radius-lg)}

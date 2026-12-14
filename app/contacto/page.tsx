@@ -1,15 +1,20 @@
 import type { Metadata } from 'next';
+import Image from 'next/image';
+import { pageMeta } from '@/lib/seo';
+import { BreadcrumbLd } from '@/components/Breadcrumb';
 import Link from 'next/link';
 import { Icon } from '@/components/Icon';
 import { SITE, waLink } from '@/lib/site';
 
-export const metadata: Metadata = { title: 'Contacto', description: 'Reserva por WhatsApp al 809-940-4545. Finca Paraíso está en Jayaco, Bonao, República Dominicana.' };
 
 const HELLO = 'Hola Finca Paraíso, quiero información para reservar.';
+
+export const metadata: Metadata = pageMeta({ title: 'Contacto y ubicación', description: 'Reserva en Finca Paraíso por WhatsApp al 809-940-4545. Estamos en Jayaco, Bonao, República Dominicana.', path: '/contacto' });
 
 export default function ContactoPage() {
   return (
     <>
+      <BreadcrumbLd name={'Contacto'} path="/contacto" />
 
 <section className="band" style={{paddingTop:'clamp(32px,5vw,56px)'}}>
  <div className="wrap ct">
@@ -28,7 +33,7 @@ export default function ContactoPage() {
     <a className="fp-btn" href={SITE.mapsUrl} target="_blank" rel="noopener"><Icon name="ubicacion" className="i" />Ver Jayaco en el mapa</a>
    </div>
   </div>
-  <img src="/img/lago-presa.jpg" alt="La presa entre montañas en Jayaco" />
+  <Image src="/img/lago-presa.jpg" alt="La presa entre montañas en Jayaco" width={828} height={136} sizes="(max-width: 820px) 100vw, 50vw" priority />
  </div>
 </section>
 

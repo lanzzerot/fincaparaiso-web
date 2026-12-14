@@ -3,7 +3,6 @@
 export const SITE = {
   name: 'Finca Paraíso',
   tagline: 'Proyecto ecológico',
-  url: 'https://fincaparaiso.do', // cambiar por el dominio real
   // WhatsApp que recibe TODAS las cotizaciones y consultas (código de país + número, solo dígitos)
   whatsapp: '18099404545',
   whatsappDisplay: '809-940-4545',

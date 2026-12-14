@@ -1,22 +1,28 @@
 import type { Metadata } from 'next';
+import Image from 'next/image';
+import { pageMeta } from '@/lib/seo';
+import { BreadcrumbLd } from '@/components/Breadcrumb';
 import Link from 'next/link';
 import { Icon } from '@/components/Icon';
 
-export const metadata: Metadata = { title: 'Pasadía', description: 'Pasadía de 9:00 a.m. a 5:00 p.m. con kayak, pesca, baño en la presa, hamacas y cocina. RD$800 adulto, RD$600 niño.' };
+
+export const metadata: Metadata = pageMeta({ title: 'Pasadía junto a la presa', description: 'Pasadía en Finca Paraíso de 9:00 a.m. a 5:00 p.m.: kayak, pesca, baño en la presa, hamacas y cocina. RD$800 adulto, RD$600 niño.', path: '/pasadia' });
 
 export default function PasadiaPage() {
   return (
     <>
+      <BreadcrumbLd name={'Pasadía'} path="/pasadia" />
 
 <section className="page-hero">
  <div className="wrap page-hero__in">
   <div>
    <p className="crumb"><Link href="/">Inicio</Link> / Pasadía</p>
-   <h1>Etapa 1: Pasadía</h1>
+   <p className="fp-eyebrow">Etapa 1 · Pasadía</p>
+   <h1>Pasadía en Bonao junto a la presa</h1>
    <p className="lead">Disfruta tu día: llega en la mañana, rema, pesca, báñate en la presa y descansa en una hamaca hasta la tarde.</p>
    <div className="chips"><span className="fp-badge"><Icon name="reloj" />9:00 a.m. a 5:00 p.m.</span><span className="fp-badge"><Icon name="calendario" />Viernes a domingo</span></div>
   </div>
-  <img src="/img/lago-presa.jpg" alt="La presa rodeada de montañas verdes" />
+  <Image src="/img/lago-presa.jpg" alt="La presa rodeada de montañas verdes" width={828} height={136} sizes="(max-width: 820px) 100vw, 50vw" priority />
  </div>
 </section>
 <section className="band">

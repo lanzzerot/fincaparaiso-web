@@ -1,22 +1,28 @@
 import type { Metadata } from 'next';
+import Image from 'next/image';
+import { pageMeta } from '@/lib/seo';
+import { BreadcrumbLd } from '@/components/Breadcrumb';
 import Link from 'next/link';
 import { Icon } from '@/components/Icon';
 
-export const metadata: Metadata = { title: 'Camping', description: 'Camping Libre y Sencillo a la orilla de la presa: precios por adulto y niño, capacidad para 80 personas y todo lo que incluye.' };
+
+export const metadata: Metadata = pageMeta({ title: 'Camping a la orilla de la presa', description: 'Camping Libre y Sencillo en Jayaco, Bonao: desde RD$1,000 por adulto. Kayak, pesca, baño en la presa, cocina a leña y fogata. Capacidad 80 personas.', path: '/camping' });
 
 export default function CampingPage() {
   return (
     <>
+      <BreadcrumbLd name={'Camping'} path="/camping" />
 
 <section className="page-hero">
  <div className="wrap page-hero__in">
   <div>
    <p className="crumb"><Link href="/">Inicio</Link> / Camping</p>
-   <h1>Etapa 1: Camping</h1>
+   <p className="fp-eyebrow">Etapa 1 · Camping</p>
+   <h1>Camping junto a la presa en Bonao</h1>
    <p className="lead">Acampa a la orilla de la presa con acceso a todas las instalaciones: baños, duchas, cocina a leña, BBQ, horno de pizza y parqueo.</p>
    <div className="chips"><span className="fp-badge"><Icon name="usuarios" />Capacidad: 80 personas</span><span className="fp-badge"><Icon name="reloj" />Check in 3:00 p.m.</span></div>
   </div>
-  <img src="/img/hero-carpa.jpg" alt="Casa de campaña frente a la presa" />
+  <Image src="/img/hero-carpa.jpg" alt="Casa de campaña frente a la presa" width={590} height={276} sizes="(max-width: 820px) 100vw, 50vw" priority />
  </div>
 </section>
 <section className="band">

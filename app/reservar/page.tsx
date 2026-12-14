@@ -1,13 +1,17 @@
 import type { Metadata } from 'next';
+import { pageMeta } from '@/lib/seo';
+import { BreadcrumbLd } from '@/components/Breadcrumb';
 import Link from 'next/link';
 import { Suspense } from 'react';
 import { Quote } from '@/components/Quote';
 
-export const metadata: Metadata = { title: 'Cotiza tu reserva', description: 'Cotizador de Finca Paraíso: elige camping, glamping o pasadía, noches y personas, y envía tu cotización por WhatsApp al 809-940-4545.' };
+
+export const metadata: Metadata = pageMeta({ title: 'Cotiza tu reserva', description: 'Cotiza camping, glamping o pasadía en Finca Paraíso y envía tu reserva por WhatsApp al 809-940-4545. Total al instante.', path: '/reservar' });
 
 export default function ReservarPage() {
   return (
     <section className="band" style={{ paddingTop: 'clamp(32px,5vw,56px)' }}>
+      <BreadcrumbLd name={'Reservar'} path="/reservar" />
       <div className="wrap">
         <div className="sec-head">
           <p className="crumb crumb--dk"><Link href="/">Inicio</Link> / Reservar</p>

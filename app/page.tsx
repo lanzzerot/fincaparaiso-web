@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import Link from 'next/link';
 import { Icon } from '@/components/Icon';
 
@@ -22,7 +23,7 @@ export default function HomePage() {
    </ul>
   </div>
   <div className="hero__pic">
-   <img src="/img/hero-carpa.jpg" alt="Casa de campaña en la grama frente a la presa, con montañas al fondo" />
+   <Image src="/img/hero-carpa.jpg" alt="Casa de campaña en la grama frente a la presa, con montañas al fondo" width={590} height={276} sizes="(max-width: 820px) 100vw, 50vw" priority />
    <p className="hero__stamp">Paraíso a otro nivel<small>Desde RD$600 la pasadía</small></p>
   </div>
  </div>
@@ -41,9 +42,9 @@ export default function HomePage() {
    <div className="fp-divider" role="presentation"><Icon name="hoja" className="i" /></div>
   </div>
   <div className="exp">
-   <Link href="/camping"><img src="/img/act-hamacas.jpg" alt="Hamaca entre árboles frente a la presa" /><div className="b"><p className="fp-eyebrow">Etapa 1 · hasta 80 personas</p><h3>Camping</h3><p>Trae tu casa de acampar o te la tenemos lista con colchón inflable. Acceso a todo: kayak, baño en la presa, cocina a leña.</p><p className="p">desde <strong>RD$1,000</strong> por adulto</p><span className="go">Ver planes <Icon name="flecha" className="i" /></span></div></Link>
-   <Link href="/glamping"><img src="/img/glamping-casita.jpg" alt="Rancho de techo de cana con casa de campaña y fogata" /><div className="b"><p className="fp-eyebrow">Etapa 2 · área exclusiva</p><h3>Glamping</h3><p>Ranchos privados con cama, sábanas y toallas, baño y ducha propios, cocina a gas y fogata.</p><p className="p">desde <strong>RD$5,500</strong> la noche</p><span className="go">Ver ranchos <Icon name="flecha" className="i" /></span></div></Link>
-   <Link href="/pasadia"><img src="/img/lago-presa.jpg" alt="Vista panorámica de la presa rodeada de montañas" /><div className="b"><p className="fp-eyebrow">De 9:00 a.m. a 5:00 p.m.</p><h3>Pasadía</h3><p>Un día completo de kayak, pesca, hamacas, dominó y baño en la presa, con parqueo privado.</p><p className="p">desde <strong>RD$600</strong> por niño</p><span className="go">Ver detalles <Icon name="flecha" className="i" /></span></div></Link>
+   <Link href="/camping"><Image src="/img/act-hamacas.jpg" alt="Hamaca entre árboles frente a la presa" width={144} height={212} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><p className="fp-eyebrow">Etapa 1 · hasta 80 personas</p><h3>Camping</h3><p>Trae tu casa de acampar o te la tenemos lista con colchón inflable. Acceso a todo: kayak, baño en la presa, cocina a leña.</p><p className="p">desde <strong>RD$1,000</strong> por adulto</p><span className="go">Ver planes <Icon name="flecha" className="i" /></span></div></Link>
+   <Link href="/glamping"><Image src="/img/glamping-casita.jpg" alt="Rancho de techo de cana con casa de campaña y fogata" width={390} height={214} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><p className="fp-eyebrow">Etapa 2 · área exclusiva</p><h3>Glamping</h3><p>Ranchos privados con cama, sábanas y toallas, baño y ducha propios, cocina a gas y fogata.</p><p className="p">desde <strong>RD$5,500</strong> la noche</p><span className="go">Ver ranchos <Icon name="flecha" className="i" /></span></div></Link>
+   <Link href="/pasadia"><Image src="/img/lago-presa.jpg" alt="Vista panorámica de la presa rodeada de montañas" width={828} height={136} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><p className="fp-eyebrow">De 9:00 a.m. a 5:00 p.m.</p><h3>Pasadía</h3><p>Un día completo de kayak, pesca, hamacas, dominó y baño en la presa, con parqueo privado.</p><p className="p">desde <strong>RD$600</strong> por niño</p><span className="go">Ver detalles <Icon name="flecha" className="i" /></span></div></Link>
   </div>
  </div>
 </section>
@@ -74,12 +75,12 @@ export default function HomePage() {
 <section className="band">
  <div className="wrap split">
   <div className="mosaic">
-   <img src="/img/act-kayak.jpg" alt="Dos personas en kayak en la presa" />
-   <img src="/img/act-fogata.jpg" alt="Fogata de noche junto al agua" />
-   <img src="/img/act-pesca.jpg" alt="Persona pescando desde la orilla" />
-   <img src="/img/act-paddle.jpg" alt="Dos personas en paddle board" />
-   <img src="/img/act-caballo.jpg" alt="Paseo a caballo" />
-   <img src="/img/act-domino.jpg" alt="Juego de dominó en una mesa" />
+   <Image src="/img/act-kayak.jpg" alt="Dos personas en kayak en la presa" width={138} height={212} sizes="(max-width: 820px) 100vw, 50vw" />
+   <Image src="/img/act-fogata.jpg" alt="Fogata de noche junto al agua" width={126} height={212} sizes="(max-width: 820px) 100vw, 50vw" />
+   <Image src="/img/act-pesca.jpg" alt="Persona pescando desde la orilla" width={144} height={212} sizes="(max-width: 820px) 100vw, 50vw" />
+   <Image src="/img/act-paddle.jpg" alt="Dos personas en paddle board" width={216} height={156} sizes="(max-width: 820px) 100vw, 50vw" />
+   <Image src="/img/act-caballo.jpg" alt="Paseo a caballo" width={218} height={156} sizes="(max-width: 820px) 100vw, 50vw" />
+   <Image src="/img/act-domino.jpg" alt="Juego de dominó en una mesa" width={138} height={212} sizes="(max-width: 820px) 100vw, 50vw" />
   </div>
   <div className="sec-head" style={{margin:'0'}}>
    <p className="fp-eyebrow">Actividades</p>
@@ -100,8 +101,8 @@ export default function HomePage() {
    <div><Link className="fp-btn fp-btn--light" href="/comidas">Ver el menú</Link></div>
   </div>
   <div className="plates">
-   <img src="/img/comida-almuerzo.jpg" alt="Plato de moro de habichuela negra, pescado frito y ensalada" />
-   <img src="/img/comida-cena.jpg" alt="Plato de víveres con salami, queso frito y huevos" />
+   <Image src="/img/comida-almuerzo.jpg" alt="Plato de moro de habichuela negra, pescado frito y ensalada" width={568} height={190} sizes="(max-width: 820px) 100vw, 50vw" />
+   <Image src="/img/comida-cena.jpg" alt="Plato de víveres con salami, queso frito y huevos" width={670} height={196} sizes="(max-width: 820px) 100vw, 50vw" />
   </div>
  </div>
 </section>
