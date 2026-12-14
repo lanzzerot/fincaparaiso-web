@@ -1,6 +1,6 @@
 # Finca Paraíso — web comercial
 
-Sitio de **Finca Paraíso**, proyecto ecológico de camping, glamping y pasadías en Jayaco, Bonao (República Dominicana). Next.js 15 (App Router) + TypeScript, sin dependencias de UI: todo el estilo sale del sistema de diseño de la marca.
+Sitio de **Finca Paraíso**, proyecto ecológico de camping, glamping y pasadías en Jayaco, Bonao (República Dominicana). Next.js 16 (App Router) + TypeScript, sin dependencias de UI: todo el estilo sale del sistema de diseño de la marca.
 
 ## Rutas
 
