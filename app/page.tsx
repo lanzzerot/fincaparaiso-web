@@ -14,7 +14,7 @@ export default function HomePage() {
    <p className="lead">Aquí comienza una experiencia en contacto con la naturaleza: kayak, pesca, fogata, cocina a leña y noches bajo las estrellas en Jayaco, Bonao.</p>
    <div className="hero__cta">
     <Link className="fp-btn fp-btn--sun" href="/reservar"><Icon name="calendario" className="i" />Cotiza tu reserva</Link>
-    <Link className="fp-btn fp-btn--light" href="/camping">Ver planes y precios</Link>
+    <Link className="fp-btn" href="/camping">Ver planes y precios</Link>
    </div>
    <ul className="hero__facts">
     <li><Icon name="calendario" className="i" />Viernes a domingo y lunes feriados</li>
