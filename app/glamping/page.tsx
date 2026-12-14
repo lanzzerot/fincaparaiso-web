@@ -6,7 +6,7 @@ import Link from 'next/link';
 import { Icon } from '@/components/Icon';
 
 
-export const metadata: Metadata = pageMeta({ title: 'Glamping privado en Bonao', description: 'Glamping La Casita (2 personas, RD$5,500) y La Mansión (4 personas, RD$10,000) en Bonao: cama, baño y ducha privados, fogata y kayak.', path: '/glamping' });
+export const metadata: Metadata = pageMeta({ title: 'Glamping en la Presa Rincón, Bonao', description: 'Glamping La Casita (2 personas, RD$5,500) y La Mansión (4 personas, RD$10,000) en Bonao: cama, baño y ducha privados, fogata y kayak.', path: '/glamping' });
 
 export default function GlampingPage() {
   return (
@@ -18,7 +18,7 @@ export default function GlampingPage() {
   <div>
    <p className="crumb"><Link href="/">Inicio</Link> / Glamping</p>
    <p className="fp-eyebrow">Etapa 2 · Glamping</p>
-   <h1>Glamping privado en Bonao</h1>
+   <h1>Glamping privado en la Presa Rincón, Bonao</h1>
    <p className="lead">Glamping de techo de cana en un área exclusiva y privada, con cama de verdad, baño y ducha propios. Camping con comodidad.</p>
    <div className="chips"><span className="fp-badge"><Icon name="usuarios" />Capacidad: 25 personas</span><span className="fp-badge fp-badge--forest">Área exclusiva y privada</span></div>
   </div>

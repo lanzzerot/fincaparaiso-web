@@ -9,7 +9,7 @@ import { pageMeta, SITE_URL } from '@/lib/seo';
 
 export const metadata: Metadata = pageMeta({
   title: 'Galería de fotos',
-  description: 'Fotos reales de Finca Paraíso en Jayaco, Bonao: la presa, el área de camping, el glamping, kayak, pesca y amaneceres junto al agua.',
+  description: 'Fotos reales de Finca Paraíso en la Presa Rincón, Bonao: la presa, el área de camping, el glamping, kayak, pesca y amaneceres junto al agua.',
   path: '/galeria',
 });
 

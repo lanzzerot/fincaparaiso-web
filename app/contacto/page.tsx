@@ -9,7 +9,7 @@ import { SITE, waLink } from '@/lib/site';
 
 const HELLO = 'Hola Finca Paraíso, quiero información para reservar.';
 
-export const metadata: Metadata = pageMeta({ title: 'Contacto y ubicación', description: 'Reserva en Finca Paraíso por WhatsApp al 809-940-4545. Estamos en Jayaco, Bonao, República Dominicana.', path: '/contacto' });
+export const metadata: Metadata = pageMeta({ title: 'Contacto y ubicación', description: 'Reserva en Finca Paraíso por WhatsApp al 809-940-4545. Estamos en la Presa Rincón, Jayaco, Bonao, República Dominicana.', path: '/contacto' });
 
 export default function ContactoPage() {
   return (

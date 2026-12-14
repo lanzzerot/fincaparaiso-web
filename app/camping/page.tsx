@@ -6,7 +6,7 @@ import Link from 'next/link';
 import { Icon } from '@/components/Icon';
 
 
-export const metadata: Metadata = pageMeta({ title: 'Camping a la orilla de la presa', description: 'Camping Libre y Sencillo en Jayaco, Bonao: desde RD$1,000 por adulto. Kayak, pesca, baño en la presa, cocina a leña y fogata. Capacidad 80 personas.', path: '/camping' });
+export const metadata: Metadata = pageMeta({ title: 'Camping en la Presa Rincón, Bonao', description: 'Camping Libre y Sencillo en la Presa Rincón, Bonao: desde RD$1,000 por adulto. Kayak, pesca, baño en la presa, cocina a leña y fogata. Capacidad 80 personas.', path: '/camping' });
 
 export default function CampingPage() {
   return (
@@ -18,7 +18,7 @@ export default function CampingPage() {
   <div>
    <p className="crumb"><Link href="/">Inicio</Link> / Camping</p>
    <p className="fp-eyebrow">Etapa 1 · Camping</p>
-   <h1>Camping junto a la presa en Bonao</h1>
+   <h1>Camping en la Presa Rincón, Bonao</h1>
    <p className="lead">Acampa a la orilla de la presa con acceso a todas las instalaciones: baños, duchas, cocina a leña, BBQ, horno de pizza y parqueo.</p>
    <div className="chips"><span className="fp-badge"><Icon name="usuarios" />Capacidad: 80 personas</span><span className="fp-badge"><Icon name="reloj" />Check in y check out 3:00 p.m.</span></div>
   </div>

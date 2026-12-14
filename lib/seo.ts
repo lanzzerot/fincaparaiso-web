@@ -9,7 +9,7 @@ export const SITE_URL = (
 ).replace(/\/$/, '');
 
 export const KEYWORDS = [
-  'Finca Paraíso', 'camping en Bonao', 'glamping República Dominicana', 'glamping en Bonao', 'pasadía Bonao',
+  'Finca Paraíso', 'Presa Rincón', 'Presa de Rincón Bonao', 'camping Presa Rincón', 'camping en Bonao', 'glamping República Dominicana', 'glamping en Bonao', 'pasadía Bonao',
   'camping República Dominicana', 'Jayaco Bonao', 'camping junto a la presa', 'kayak Bonao', 'ecoturismo Monseñor Nouel',
   'pasadía cerca de Santo Domingo', 'lugares para acampar en RD', 'proyecto ecológico',
 ];
@@ -43,7 +43,7 @@ export function businessJsonLd() {
       '@id': `${SITE_URL}/#negocio`,
       name: SITE.name,
       alternateName: 'Finca Paraíso Proyecto Ecológico',
-      description: 'Proyecto ecológico de camping, glamping y pasadías a la orilla de la presa en Jayaco, Bonao. Kayak, pesca, fogata, hamacas y cocina a leña.',
+      description: 'Proyecto ecológico de camping, glamping y pasadías a orillas de la Presa Rincón en Jayaco, Bonao. Kayak, pesca, fogata, hamacas y cocina a leña.',
       url: SITE_URL,
       logo: `${SITE_URL}/img/logo.svg`,
       image: [`${SITE_URL}/opengraph-image.jpg`, `${SITE_URL}/img/finca-camping-presa.jpg`, `${SITE_URL}/img/glamping-principal.jpg`, `${SITE_URL}/img/glamping-la-casita.jpg`, `${SITE_URL}/img/glamping-la-mansion.jpg`, `${SITE_URL}/img/relax-presa.jpg`, `${SITE_URL}/img/kayak-presa.jpg`],

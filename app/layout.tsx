@@ -23,8 +23,8 @@ const sans = localFont({
 const display = localFont({ src: './fonts/marcellus-latin-400-normal.woff2', weight: '400', variable: '--ff-display', display: 'swap' });
 const script = localFont({ src: './fonts/kaushan-script-latin-400-normal.woff2', weight: '400', variable: '--ff-script', display: 'swap' });
 
-const TITLE = 'Finca Paraíso · Camping, glamping y pasadías en Bonao';
-const DESCRIPTION = 'Proyecto ecológico de camping, glamping y pasadías a la orilla de la presa en Jayaco, Bonao, República Dominicana. Kayak, pesca, fogata y cocina a leña. Reserva por WhatsApp.';
+const TITLE = 'Finca Paraíso · Camping, glamping y pasadías en la Presa Rincón, Bonao';
+const DESCRIPTION = 'Proyecto ecológico de camping, glamping y pasadías a orillas de la Presa Rincón en Jayaco, Bonao, República Dominicana. Kayak, pesca, fogata y cocina a leña. Reserva por WhatsApp.';
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

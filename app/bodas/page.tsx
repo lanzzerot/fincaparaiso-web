@@ -10,15 +10,15 @@ import { SITE, WEDDING_PLANS, waLink } from '@/lib/site';
 import { pageMeta, SITE_URL } from '@/lib/seo';
 
 export const metadata: Metadata = pageMeta({
-  title: 'Bodas y eventos junto a la presa',
-  description: 'Celebra tu boda o evento al aire libre en Finca Paraíso, Jayaco, Bonao: ceremonia frente a la presa y las montañas, rodeada de naturaleza. Cotiza por WhatsApp.',
+  title: 'Bodas en la Presa Rincón, Bonao',
+  description: 'Celebra tu boda o evento al aire libre en Finca Paraíso, Jayaco, Bonao: ceremonia frente a la Presa Rincón y las montañas, rodeada de naturaleza. Cotiza por WhatsApp.',
   path: '/bodas',
 });
 
 const MSG = 'Hola Finca Paraíso, quiero información para celebrar una boda/evento en la finca. Fecha tentativa: ___. Cantidad de invitados: ___.';
 
 const POINTS: { icon: Parameters<typeof Icon>[0]['name']; title: string; text: string }[] = [
-  { icon: 'presa', title: 'Ceremonia frente a la presa', text: 'Un área abierta a la orilla del agua, con las montañas de fondo y los árboles dando sombra.' },
+  { icon: 'presa', title: 'Ceremonia frente a la Presa Rincón', text: 'Un área abierta a la orilla del agua, con las montañas de fondo y los árboles dando sombra.' },
   { icon: 'hoja', title: 'Rodeados de naturaleza', text: 'Grama, árboles y ranchos de cana: un escenario natural que no necesita mucha decoración.' },
   { icon: 'carpa', title: 'Tus invitados se pueden quedar', text: 'Combina la celebración con camping o glamping para que la fiesta siga al día siguiente.' },
   { icon: 'olla', title: 'Comida tipo buffet', text: 'Servicio de comida tipo buffet para tus invitados, incluido en los dos planes.' },
@@ -45,7 +45,7 @@ export default function BodasPage() {
           <div>
             <p className="crumb"><Link href="/">Inicio</Link> / Bodas y eventos</p>
             <p className="fp-eyebrow">Bodas y eventos</p>
-            <h1>Tu boda a la orilla de la presa</h1>
+            <h1>Tu boda a orillas de la Presa Rincón, Bonao</h1>
             <p className="lead">Di «sí» frente al agua y las montañas de Jayaco. Nos encargamos de todo: wedding planner, montaje, decoración y comida, con el Plan básico o el Plan full.</p>
             <div className="chips" style={{ gap: 12 }}>
               <a className="fp-btn fp-btn--sun" href={waLink(MSG)} target="_blank" rel="noopener"><Icon name="mensaje" className="i" />Cotizar mi boda por WhatsApp</a>

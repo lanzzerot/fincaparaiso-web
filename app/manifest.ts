@@ -4,7 +4,7 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     name: 'Finca Paraíso · Proyecto ecológico',
     short_name: 'Finca Paraíso',
-    description: 'Camping, glamping y pasadías a la orilla de la presa en Jayaco, Bonao.',
+    description: 'Camping, glamping y pasadías a orillas de la Presa Rincón en Jayaco, Bonao.',
     start_url: '/',
     display: 'standalone',
     background_color: '#F7F2E6',

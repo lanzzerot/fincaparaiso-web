@@ -6,7 +6,7 @@ import Link from 'next/link';
 import { Icon } from '@/components/Icon';
 
 
-export const metadata: Metadata = pageMeta({ title: 'Pasadía junto a la presa', description: 'Pasadía en Finca Paraíso de 9:00 a.m. a 5:00 p.m.: kayak, pesca, baño en la presa, hamacas y cocina. RD$800 por persona.', path: '/pasadia' });
+export const metadata: Metadata = pageMeta({ title: 'Pasadía en la Presa Rincón, Bonao', description: 'Pasadía en Finca Paraíso, Presa Rincón (Bonao), de 9:00 a.m. a 5:00 p.m.: kayak, pesca, baño en la presa, hamacas y cocina. RD$800 por persona.', path: '/pasadia' });
 
 export default function PasadiaPage() {
   return (
@@ -18,7 +18,7 @@ export default function PasadiaPage() {
   <div>
    <p className="crumb"><Link href="/">Inicio</Link> / Pasadía</p>
    <p className="fp-eyebrow">Etapa 1 · Pasadía</p>
-   <h1>Pasadía en Bonao junto a la presa</h1>
+   <h1>Pasadía en la Presa Rincón, Bonao</h1>
    <p className="lead">Disfruta tu día: llega en la mañana, rema, pesca, báñate en la presa y descansa en una hamaca hasta la tarde.</p>
    <div className="chips"><span className="fp-badge"><Icon name="reloj" />9:00 a.m. a 5:00 p.m.</span><span className="fp-badge"><Icon name="calendario" />Viernes a domingo</span></div>
   </div>

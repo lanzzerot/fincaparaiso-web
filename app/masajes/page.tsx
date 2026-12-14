@@ -39,7 +39,7 @@ export default function MasajesPage() {
           <div>
             <p className="crumb"><Link href="/">Inicio</Link> / Masajes</p>
             <p className="fp-eyebrow">Con {MASSAGE_PARTNER}</p>
-            <h1>Masajes al aire libre junto a la presa</h1>
+            <h1>Masajes al aire libre en la Presa Rincón, Bonao</h1>
             <p className="lead">Conecta, relájate, renueva: cuerpo, mente y naturaleza. Masajes bajo el toldo, con la grama y el agua alrededor, durante tu estadía o pasadía.</p>
             <div className="chips">
               <span className="fp-badge fp-badge--sun">Desde RD$400</span>

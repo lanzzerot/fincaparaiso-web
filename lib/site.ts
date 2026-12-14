@@ -7,7 +7,7 @@ export const SITE = {
   whatsapp: '18099404545',
   whatsappDisplay: '809-940-4545',
   instagram: '', // usuario sin @ (vacío = oculto)
-  location: 'Jayaco, Bonao, República Dominicana',
+  location: 'Presa Rincón, Jayaco, Bonao, República Dominicana',
   mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Jayaco%2C%20Bonao%2C%20Rep%C3%BAblica%20Dominicana',
   payee: 'Indy Pou',
 };
