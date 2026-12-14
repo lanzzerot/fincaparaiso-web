@@ -29,10 +29,10 @@ export function calc(q: QuoteState) {
     rows.push([`${s(q.ad, 'adulto', 'adultos')} × ${money(P.ad[n])} (${s(n, 'noche', 'noches')})`, q.ad * P.ad[n]]);
     if (q.ni) rows.push([`${s(q.ni, 'niño', 'niños')} × ${money(P.ni[n])}`, q.ni * P.ni[n]]);
   } else if (P.kind === 'unit') {
-    rows.push([`${s(q.un, 'rancho', 'ranchos')} × ${money(P.unit[n])} (${s(n, 'noche', 'noches')})`, q.un * P.unit[n]]);
+    rows.push([`${s(q.un, 'glamping', 'glampings')} × ${money(P.unit[n])} (${s(n, 'noche', 'noches')})`, q.un * P.unit[n]]);
     if (people > q.un * P.cap) {
       const need = Math.ceil(people / P.cap);
-      warn.push(`${P.name} es para ${P.cap} personas por rancho: con ${people} personas necesitas ${s(need, 'rancho', 'ranchos')}.`);
+      warn.push(`${P.name} es para ${P.cap} personas por glamping: con ${people} personas necesitas ${s(need, 'glamping', 'glampings')}.`);
     }
   } else {
     rows.push([`${s(q.ad, 'adulto', 'adultos')} × ${money(P.ad)}`, q.ad * P.ad]);

@@ -99,7 +99,7 @@ export function Quote() {
               <div><span>Adultos</span><Stepper k="ad" q={q} set={set} label="adulto" /></div>
               <div><span>Niños</span><Stepper k="ni" q={q} set={set} label="niño" /></div>
               {gl && PRICES[q.plan].kind === 'unit' && (
-                <div><span>Ranchos<small>Para {(PRICES[q.plan] as PerUnit).cap} personas c/u</small></span><Stepper k="un" q={q} set={set} label="rancho" /></div>
+                <div><span>Glampings<small>Para {(PRICES[q.plan] as PerUnit).cap} personas c/u</small></span><Stepper k="un" q={q} set={set} label="glamping" /></div>
               )}
               <div><span>Mascotas<small>Máx. 2 por grupo de 8</small></span><Stepper k="pe" q={q} set={set} label="mascota" /></div>
             </div>

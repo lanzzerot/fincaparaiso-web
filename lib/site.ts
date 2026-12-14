@@ -30,7 +30,7 @@ export const PRICES: Record<PlanId, Price> = {
 
 export const PLANS: Record<Exp, [PlanId, string, string][]> = {
   camping: [['camping-libre', 'Libre', 'Traes tu casa de acampar'], ['camping-sencillo', 'Sencillo', 'Casa de campaña y colchón incluidos']],
-  glamping: [['glamping-casita', 'La Casita', 'Rancho para 2'], ['glamping-mansion', 'La Mansión', 'Rancho para 4']],
+  glamping: [['glamping-casita', 'La Casita', 'Glamping para 2'], ['glamping-mansion', 'La Mansión', 'Glamping para 4']],
   pasadia: [['pasadia', 'Pasadía', '9:00 a.m. a 5:00 p.m.']],
 };
 
@@ -63,9 +63,9 @@ export const FAQ: [string, string][] = [
   ['¿Con cuánto tiempo debo reservar?', 'De 5 a 3 días antes, a más tardar el jueves. Si es el mismo día, solo si confirmas el pago de inmediato.'],
   ['¿Cómo se paga?', 'Por transferencia a nuestras cuentas a nombre de Indy Pou. Te compartimos los datos por WhatsApp al confirmar disponibilidad.'],
   ['¿Puedo cancelar?', 'El pago no aplica devolución. Puedes cambiar la fecha si cancelas con 2 días de antelación, y el crédito es válido por 3 meses.'],
-  ['¿A qué hora es el check in?', 'Check in y check out a las 3:00 p.m. Si quieres llegar antes, el early check in cuesta RD$300 por persona. La pasadía es de 9:00 a.m. a 5:00 p.m.'],
+  ['¿A qué hora es el check in?', 'Check in y check out a las 3:00 p.m.: 24 horas para disfrutar del Paraíso. Si quieres llegar antes, el early check in cuesta RD$300 por persona. La pasadía es de 9:00 a.m. a 5:00 p.m.'],
   ['¿Qué diferencia hay entre Camping Libre y Sencillo?', 'En Libre traes tu propia casa de acampar. En Sencillo te damos casa de campaña y colchón inflable. Ambos incluyen kayak, pesca, baño en la presa, cocina, BBQ, horno de pizza, fogata, hamacas y dominó.'],
-  ['¿Qué incluye el glamping?', 'Rancho en área exclusiva y privada con cama, sábana y toallas, fogata, kayak, pesca, cocina a gas con utensilios, baño y ducha privados, parqueo y acceso a toda la finca. La Casita es para 2 personas y La Mansión para 4.'],
+  ['¿Qué incluye el glamping?', 'Glamping en área exclusiva y privada con cama, sábana y toallas, fogata, kayak, pesca, cocina a gas con utensilios, baño y ducha privados, parqueo y acceso a toda la finca. La Casita es para 2 personas y La Mansión para 4.'],
   ['¿Hay luz eléctrica?', 'No. La finca no cuenta con energía eléctrica: trae cargador portátil, foco y abanico portátil en temporada de calor.'],
   ['¿Puedo llevar a mi mascota?', 'Sí, máximo 2 mascotas pequeñas por grupo de 8 personas. Deben estar donde no molesten a otros huéspedes, debes recoger sus heces y en la noche deben estar amarradas.'],
   ['¿Cómo llego?', 'Enviamos la ubicación al confirmar el pago. Hay 2.5 km de camino no asfaltado: entran todos los vehículos, mejor si es alto, y con mucha lluvia solo 4×4.'],

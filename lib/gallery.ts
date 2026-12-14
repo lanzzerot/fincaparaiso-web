@@ -14,5 +14,5 @@ export const GALLERY: Photo[] = [
   { src: '/img/camping-colores.jpg', alt: 'Casas de campaña de colores frente al agua', w: 960, h: 1280 },
   { src: '/img/glamping-la-casita.jpg', alt: 'Glamping La Casita', w: 720, h: 1280 },
   { src: '/img/camping-sendero.jpg', alt: 'Sendero entre las casas de campaña y las hamacas', w: 960, h: 1280 },
-  { src: '/img/glamping-rancho.jpg', alt: 'Rancho de glamping con sillas rojas', w: 1290, h: 1526 },
+  { src: '/img/glamping-rancho.jpg', alt: 'Glamping con techo de cana y sillas rojas', w: 1290, h: 1526 },
 ];

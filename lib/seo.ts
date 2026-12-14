@@ -31,7 +31,7 @@ const PHONE = '+1-' + SITE.whatsappDisplay;
 export function businessJsonLd() {
   const offers = Object.values(PRICES).map((p) => {
     const price = p.kind === 'unit' ? p.unit[1] : p.kind === 'person' ? p.ad[1] : p.ad;
-    const unit = p.kind === 'unit' ? 'por rancho, 1 noche' : p.kind === 'person' ? 'por adulto, 1 noche' : 'por adulto';
+    const unit = p.kind === 'unit' ? 'por glamping, 1 noche' : p.kind === 'person' ? 'por adulto, 1 noche' : 'por adulto';
     return { '@type': 'Offer', name: p.name, description: `${p.name}: ${money(price)} ${unit}`, price, priceCurrency: 'DOP', availability: 'https://schema.org/InStock', url: `${SITE_URL}/reservar` };
   });
   offers.push(...MASSAGES.map((m) => ({ '@type': 'Offer', name: `${m.label} (${m.minutes} min)`, description: `Masaje con ${MASSAGE_PARTNER}, mínimo 5 personas: ${money(m.price)}`, price: m.price, priceCurrency: 'DOP', availability: 'https://schema.org/InStock', url: `${SITE_URL}/actividades#masajes` })));

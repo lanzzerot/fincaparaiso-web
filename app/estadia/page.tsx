@@ -30,7 +30,7 @@ export default function EstadiaPage() {
    <h2 className="fp-brush fp-brush--sm">Horarios</h2>
    <p><strong>Solo bajo reserva previa.</strong> De viernes a domingo y lunes feriados.</p>
    <div className="kv">
-    <div><b>3:00 p.m.</b><span>Check in y check out</span></div>
+    <div><b>3:00 p.m.</b><span>Check in y check out: 24 horas para disfrutar del Paraíso</span></div>
     <div><b>9:00 a.m. – 5:00 p.m.</b><span>Pasadía</span></div>
     <div><b>RD$300 p/p</b><span>Early check in</span></div>
    </div>

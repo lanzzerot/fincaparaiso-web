@@ -45,7 +45,7 @@ export default function HomePage() {
   </div>
   <div className="exp">
    <Link href="/camping"><Image src="/img/camping-orilla.jpg" alt="Casas de campaña en la grama a la orilla de la presa al atardecer" width={960} height={1280} style={{objectPosition:'50% 65%'}} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><p className="fp-eyebrow">Etapa 1 · hasta 80 personas</p><h3>Camping</h3><p>Trae tu casa de acampar o te la tenemos lista con colchón inflable. Acceso a todo: kayak, baño en la presa, cocina a leña.</p><p className="p">desde <strong>RD$1,000</strong> por adulto</p><span className="go">Ver planes <Icon name="flecha" className="i" /></span></div></Link>
-   <Link href="/glamping"><Image src="/img/glamping-la-casita.jpg" alt="Rancho de glamping de techo de cana con casa de campaña y sillas rojas" width={720} height={1280} style={{objectPosition:'50% 72%'}} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><p className="fp-eyebrow">Etapa 2 · área exclusiva</p><h3>Glamping</h3><p>Ranchos privados con cama, sábanas y toallas, baño y ducha propios, cocina a gas y fogata.</p><p className="p">desde <strong>RD$5,500</strong> la noche</p><span className="go">Ver ranchos <Icon name="flecha" className="i" /></span></div></Link>
+   <Link href="/glamping"><Image src="/img/glamping-la-casita.jpg" alt="Glamping de techo de cana con casa de campaña y sillas rojas" width={720} height={1280} style={{objectPosition:'50% 72%'}} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><p className="fp-eyebrow">Etapa 2 · área exclusiva</p><h3>Glamping</h3><p>Glamping privado con cama, sábanas y toallas, baño y ducha propios, cocina a gas y fogata.</p><p className="p">desde <strong>RD$5,500</strong> la noche</p><span className="go">Ver glamping <Icon name="flecha" className="i" /></span></div></Link>
    <Link href="/pasadia"><Image src="/img/presa-amanecer.jpg" alt="Vista panorámica de la presa rodeada de montañas" width={960} height={1280} style={{objectPosition:'50% 55%'}} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><p className="fp-eyebrow">De 9:00 a.m. a 5:00 p.m.</p><h3>Pasadía</h3><p>Un día completo de kayak, pesca, hamacas, dominó y baño en la presa, con parqueo privado.</p><p className="p">desde <strong>RD$600</strong> por niño</p><span className="go">Ver detalles <Icon name="flecha" className="i" /></span></div></Link>
   </div>
  </div>
@@ -129,7 +129,7 @@ export default function HomePage() {
   <div className="sec-head sec-head--c">
    <p className="fp-eyebrow">Galería</p>
    <h2 className="h-sec" id="galeria-t">Así se vive Finca Paraíso</h2>
-   <p className="lead">Fotos reales de la finca: la presa, el camping, los ranchos de glamping y las mañanas con café. Toca una foto para verla en grande.</p>
+   <p className="lead">Fotos reales de la finca: la presa, el camping, el glamping y las mañanas con café. Toca una foto para verla en grande.</p>
   </div>
   <Gallery photos={GALLERY} limit={9} />
   <div style={{display:'flex',justifyContent:'center',gap:'12px',flexWrap:'wrap',marginTop:'32px'}}>

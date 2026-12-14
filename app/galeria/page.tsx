@@ -9,7 +9,7 @@ import { pageMeta, SITE_URL } from '@/lib/seo';
 
 export const metadata: Metadata = pageMeta({
   title: 'Galería de fotos',
-  description: 'Fotos reales de Finca Paraíso en Jayaco, Bonao: la presa, el área de camping, los ranchos de glamping, kayak, pesca y amaneceres junto al agua.',
+  description: 'Fotos reales de Finca Paraíso en Jayaco, Bonao: la presa, el área de camping, el glamping, kayak, pesca y amaneceres junto al agua.',
   path: '/galeria',
 });
 
@@ -29,7 +29,7 @@ export default function GaleriaPage() {
         <div className="sec-head sec-head--c">
           <p className="crumb crumb--dk"><Link href="/">Inicio</Link> / Galería</p>
           <h1 className="h-display">Galería de Finca Paraíso</h1>
-          <p className="lead">Así se ve la finca: la presa, el camping, los ranchos de glamping y las mañanas con café. Toca una foto para verla en grande.</p>
+          <p className="lead">Así se ve la finca: la presa, el camping, el glamping y las mañanas con café. Toca una foto para verla en grande.</p>
           <div className="fp-divider" role="presentation"><Icon name="hoja" className="i" /></div>
         </div>
         <Gallery photos={GALLERY} />
