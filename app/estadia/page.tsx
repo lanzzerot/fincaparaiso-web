@@ -5,9 +5,11 @@ import { BreadcrumbLd } from '@/components/Breadcrumb';
 import Link from 'next/link';
 import { Icon } from '@/components/Icon';
 import { PackList } from '@/components/PackList';
+import { RULES } from '@/lib/site';
+import type { IconName } from '@/lib/icons';
 
 
-export const metadata: Metadata = pageMeta({ title: 'Información para tu estadía', description: 'Horarios, reservas, cómo llegar, uso de cocina, mascotas, recomendaciones y qué traer al camping en Finca Paraíso, Bonao.', path: '/estadia' });
+export const metadata: Metadata = pageMeta({ title: 'Información para tu estadía', description: 'Horarios, reservas, reglas, cómo llegar, uso de cocina, mascotas, recomendaciones y qué traer al camping en Finca Paraíso, Bonao.', path: '/estadia' });
 
 export default function EstadiaPage() {
   return (
@@ -57,6 +59,15 @@ export default function EstadiaPage() {
    <h2 className="fp-brush fp-brush--sm">Pet friendly</h2>
    <p>Aceptamos máximo 2 mascotas por grupo de 8 personas.</p>
    <ul><li>Debe ser pequeña.</li><li>Debe estar en un lugar donde no irrumpa en el espacio de otro huésped.</li><li>Recoger heces fecales.</li><li>En la noche, amarrada, y velar por los ladridos.</li></ul>
+  </article>
+  <article className="gcard gcard--wide" id="reglas">
+   <h2 className="fp-brush fp-brush--sm">Reglas</h2>
+   <ol className="rules">
+    {RULES.map(([ic, txt], i) => (
+     <li key={i}><span className="rules__n">{i + 1}</span><span className="fp-feature__icon"><Icon name={ic as IconName} /></span><p>{txt}</p></li>
+    ))}
+   </ol>
+   <p className="rules__end">Gracias por cuidar este paraíso natural y hacer de tu visita una experiencia inolvidable.<small>Disfruta, respeta y conserva.</small></p>
   </article>
   <article className="gcard gcard--wide">
    <h2 className="fp-brush fp-brush--sm">Recomendaciones</h2>

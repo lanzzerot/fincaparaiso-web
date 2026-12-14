@@ -1,5 +1,6 @@
 import type { MetadataRoute } from 'next';
 import { SITE_URL } from '@/lib/seo';
+import { GALLERY, WEDDINGS } from '@/lib/gallery';
 
 const ROUTES: [string, number, string[]][] = [
   ['', 1, ['finca-camping-presa', 'relax-presa', 'camping-orilla', 'camping-colores', 'cafe-fogata', 'presa-amanecer']],
@@ -9,7 +10,8 @@ const ROUTES: [string, number, string[]][] = [
   ['/pasadia', 0.9, ['relax-presa', 'presa-amanecer']],
   ['/comidas', 0.7, ['comida-almuerzo', 'comida-cena', 'comida-desayuno']],
   ['/actividades', 0.7, ['kayak-presa', 'act-fogata', 'pesca-presa', 'camping-sendero', 'act-caballo', 'act-paddle']],
-  ['/galeria', 0.7, ['finca-camping-presa', 'carpa-orilla-nubes', 'relax-presa', 'kayak-presa', 'camping-orilla', 'glamping-la-mansion', 'pesca-presa', 'presa-amanecer', 'cafe-fogata', 'camping-colores', 'glamping-la-casita', 'camping-sendero', 'glamping-rancho']],
+  ['/bodas', 0.8, WEDDINGS.map((g) => g.src.replace('/img/', '').replace('.jpg', ''))],
+  ['/galeria', 0.7, GALLERY.map((g) => g.src.replace('/img/', '').replace('.jpg', ''))],
   ['/estadia', 0.6, []],
   ['/preguntas', 0.6, []],
   ['/contacto', 0.6, []],

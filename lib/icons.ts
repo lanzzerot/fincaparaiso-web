@@ -34,6 +34,13 @@ export const ICONS = {
  "hoja": "<path d=\"M5 19c0-8 5-14 15-15-1 10-7 15-15 15z\"/><path d=\"M5 19 14 10\"/>",
  "flecha": "<path d=\"M5 12h14M13 6l6 6-6 6\"/>",
  "alerta": "<path d=\"M12 3 2 20h20z\"/><path d=\"M12 10v4M12 17v.5\"/>",
- "menu": "<path d=\"M4 7h16M4 12h16M4 17h16\"/>"
+ "menu": "<path d=\"M4 7h16M4 12h16M4 17h16\"/>",
+ "sin-musica": "<path d=\"M4 9h4l5-4v14l-5-4H4z\"/><path d=\"m17 9 5 6M22 9l-5 6\"/>",
+ "bocina": "<path d=\"M4 9h4l5-4v14l-5-4H4z\"/><path d=\"M16.5 9a4 4 0 0 1 0 6M19 6.5a8 8 0 0 1 0 11\"/>",
+ "escudo": "<path d=\"M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6z\"/><path d=\"m8.5 12 2.5 2.5 4.5-5\"/>",
+ "basura": "<path d=\"M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13\"/><path d=\"M10 11v6M14 11v6\"/>",
+ "botella": "<path d=\"M10 2h4v3l2 3v12a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2V8l2-3z\"/><path d=\"M12 17c-1.5-1-1.5-3.5 1.5-4.5 .5 2.5-.5 4-1.5 4.5z\"/>",
+ "calma": "<circle cx=\"12\" cy=\"5\" r=\"2\"/><path d=\"M12 8v5M7 11l5 2 5-2\"/><path d=\"M5 19c2-1 4-3 7-3s5 2 7 3M5 19h14\"/>",
+ "presa": "<path d=\"M4 4h16v8H4z\"/><path d=\"M8 4v8M12 4v8M16 4v8\"/><path d=\"M2 16c1.7 1.3 3.3 1.3 5 0s3.3-1.3 5 0 3.3 1.3 5 0 3.3-1.3 5 0M2 20c1.7 1.3 3.3 1.3 5 0s3.3-1.3 5 0 3.3 1.3 5 0 3.3-1.3 5 0\"/>"
 } as const;
 export type IconName = keyof typeof ICONS;

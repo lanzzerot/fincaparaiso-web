@@ -32,7 +32,7 @@ export default function ActividadesPage() {
    <li><Image src="/img/kayak-presa.jpg" alt="Dos personas remando en kayak en la presa" width={960} height={1280} style={{objectPosition:'50% 60%'}} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><span><Icon name="kayak" /></span>Paseo en kayak</div></li>
    <li><Image src="/img/pesca-presa.jpg" alt="Persona pescando desde la orilla de la presa" width={828} height={1464} style={{objectPosition:'50% 55%'}} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><span><Icon name="pesca" /></span>Derecho a pesca</div></li>
    <li><Image src="/img/act-fogata.jpg" alt="Fogata nocturna" width={126} height={212} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><span><Icon name="fogata" /></span>Fogata</div></li>
-   <li><Image src="/img/act-bano.jpg" alt="Personas bañándose en la presa" width={130} height={212} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><span><Icon name="nadar" /></span>Baño en la presa</div></li>
+   <li><Image src="/img/bano-presa.jpg" alt="Baño en la presa con chaleco salvavidas" width={1200} height={1600} style={{objectPosition:'50% 40%'}} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><span><Icon name="nadar" /></span>Baño en la presa</div></li>
    <li><Image src="/img/camping-sendero.jpg" alt="Hamacas y casas de campaña bajo los árboles" width={960} height={1280} style={{objectPosition:'50% 65%'}} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><span><Icon name="hamaca" /></span>Hamacas y columpios</div></li>
    <li><Image src="/img/act-domino.jpg" alt="Mesa de dominó" width={138} height={212} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><span><Icon name="domino" /></span>Juegos de mesa y dominó</div></li>
   </ul>
@@ -43,7 +43,7 @@ export default function ActividadesPage() {
   <div className="sec-head"><span><span className="fp-badge fp-badge--sun">Con costo extra</span></span><h2 className="h-sec">Para completar el plan</h2><p className="lead">Se reservan aparte; pregunta disponibilidad y precio al cotizar.</p></div>
   <ul className="acts">
    <li><Image src="/img/act-caballo.jpg" alt="Paseo a caballo" width={218} height={156} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><span><Icon name="herradura" /></span><div>Paseo en caballo<small>Precio a consultar</small></div></div></li>
-   <li><Image src="/img/act-bote.jpg" alt="Bote de remo en la orilla" width={220} height={156} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><span><Icon name="bote" /></span><div>Paseo en bote de remo<small>Precio a consultar</small></div></div></li>
+   <li><Image src="/img/bote-remo-presa.jpg" alt="Paseo en bote de remo por la presa" width={1290} height={1287} style={{objectPosition:'60% 75%'}} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><span><Icon name="bote" /></span><div>Paseo en bote de remo<small>Precio a consultar</small></div></div></li>
    <li><Image src="/img/act-paddle.jpg" alt="Paddle board en la presa" width={216} height={156} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><span><Icon name="remo" /></span><div>Uso de paddle<small>Precio a consultar</small></div></div></li>
    <li><Image src="/img/act-masaje.jpg" alt="Camilla de masaje al aire libre" width={226} height={156} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><span><Icon name="spa" /></span><div>Masaje<small>Desde RD$400 · mín. 5 personas</small></div></div></li>
   </ul>

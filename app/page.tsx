@@ -2,7 +2,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { Icon } from '@/components/Icon';
 import { Gallery } from '@/components/Gallery';
-import { GALLERY } from '@/lib/gallery';
+import { GALLERY, WEDDINGS } from '@/lib/gallery';
 
 export default function HomePage() {
   return (
@@ -121,6 +121,18 @@ export default function HomePage() {
    <li><span className="n">4</span><h3>Llega</h3><p>Te enviamos la ubicación. Check in desde las 3:00 p.m.</p></li>
   </ol>
   <div style={{display:'flex',justifyContent:'center',marginTop:'36px'}}><Link className="fp-btn fp-btn--sun" href="/reservar">Empezar mi cotización <Icon name="flecha" className="i" /></Link></div>
+ </div>
+</section>
+
+<section className="band" aria-labelledby="bodas-t">
+ <div className="wrap wed-teaser">
+  <Image src="/img/boda-ramo.jpg" alt="Lanzamiento del ramo frente a la presa" width={WEDDINGS[3].w} height={WEDDINGS[3].h} style={{objectPosition:'50% 55%'}} sizes="(max-width: 820px) 100vw, 50vw" />
+  <div className="sec-head" style={{margin:0}}>
+   <p className="fp-eyebrow">Bodas y eventos</p>
+   <h2 className="h-sec" id="bodas-t">Tu boda a la orilla de la presa</h2>
+   <p className="lead">Ceremonias al aire libre con el agua y las montañas de fondo. Cuéntanos tu idea y te enviamos una propuesta.</p>
+   <div><Link className="fp-btn fp-btn--primary" href="/bodas">Ver bodas en la finca <Icon name="flecha" className="i" /></Link></div>
+  </div>
  </div>
 </section>
 

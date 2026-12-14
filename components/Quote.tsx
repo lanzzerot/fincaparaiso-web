@@ -162,6 +162,7 @@ export function Quote() {
             <a className="fp-btn fp-btn--sun fp-btn--block" href={waLink(msg)} target="_blank" rel="noopener"><Icon name="mensaje" className="i" />Enviar por WhatsApp</a>
             <button type="button" className="fp-btn fp-btn--light fp-btn--block" onClick={copy}>Copiar cotización</button>
           </div>
+          <p className="muted">Al reservar aceptas las <a href="/estadia#reglas" style={{ color: '#F7D57A' }}>reglas de la finca</a>.</p>
           <p className="muted">Se envía al WhatsApp {SITE.whatsappDisplay}. Pago por transferencia a nombre de {SITE.payee}. El pago no aplica devolución; cambio de fecha con 2 días de antelación, válido por 3 meses.</p>
         </aside>
       </div>

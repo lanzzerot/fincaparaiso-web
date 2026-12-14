@@ -56,6 +56,18 @@ export const MASSAGES = [
 ] as const;
 export type MassageId = (typeof MASSAGES)[number]['id'];
 
+/* Reglas de la finca */
+export const RULES: [string, string][] = [
+  ['presa', 'No acceder a la presa después de las 6:30 p.m.'],
+  ['sin-musica', 'No está permitida la música en la enramada; en las demás áreas, máximo hasta las 10:30 p.m.'],
+  ['bocina', 'Solo se permiten bocinas pequeñas, para conservar la paz del ambiente.'],
+  ['olla', 'Debes fregar todos los utensilios utilizados si no has adquirido el servicio de comida.'],
+  ['escudo', 'Eres responsable de cubrir el costo de cualquier objeto dañado por tu persona.'],
+  ['basura', 'Recoge tus desechos y tu producción de basura.'],
+  ['botella', 'Evita el uso de plástico desechable en nuestras instalaciones.'],
+  ['calma', 'Respeta el descanso de los demás clientes.'],
+];
+
 export const PACK = ['Bulto o mochila', 'Foco y abanico portátil', 'Bloqueador solar', 'Repelente', 'Productos de aseo', 'Toalla y sábanas', 'Tenis o crocs', 'Silla de playa', 'Traje de baño', 'Neverita con hielo', 'Snack', 'Medicamentos'];
 
 export const FAQ: [string, string][] = [
@@ -71,6 +83,8 @@ export const FAQ: [string, string][] = [
   ['¿Cómo llego?', 'Enviamos la ubicación al confirmar el pago. Hay 2.5 km de camino no asfaltado: entran todos los vehículos, mejor si es alto, y con mucha lluvia solo 4×4.'],
   ['¿Puedo cocinar?', 'Sí. El camping y la pasadía incluyen la cocina a leña, el BBQ, el horno de pizza y sus utensilios; solo friégalos al terminar. También ofrecemos el Combo de las 3 comidas a RD$1,700 por persona para grupos de 10 o más.'],
   ['¿El área es privada?', 'El camping es un área compartida con otros huéspedes. Si buscas privacidad, el glamping está en un área exclusiva.'],
+  ['¿Hay horario para la música?', 'No se permite música en la enramada. En las demás áreas, máximo hasta las 10:30 p.m. y solo con bocinas pequeñas. Tampoco se puede acceder a la presa después de las 6:30 p.m.'],
+  ['¿Se pueden hacer bodas o eventos?', 'Sí. La finca tiene un área al aire libre frente a la presa para ceremonias y celebraciones. Escríbenos por WhatsApp con la fecha y la cantidad de invitados para enviarte una propuesta.'],
   ['¿Ofrecen masajes?', 'Sí, con Nature Massage: Relajante (45 min) RD$2,500, Descontracturante (45 min) RD$3,000, Descarga muscular superior (30 min) RD$2,000 y Masaje facial (15 min) RD$400. Se reservan para un mínimo de 5 personas; agrégalos en el cotizador.'],
   ['¿Hay mosquitos o ranas?', 'Estamos junto a la presa: trae repelente, protector solar y ropa de manga larga. También aparecen ranas; si les tienes fobia, no te recomendamos reservar.'],
 ];
@@ -81,6 +95,7 @@ export const NAV = [
   { href: '/pasadia', label: 'Pasadía' },
   { href: '/comidas', label: 'Comidas' },
   { href: '/actividades', label: 'Actividades' },
+  { href: '/bodas', label: 'Bodas' },
   { href: '/estadia', label: 'Tu estadía' },
   { href: '/preguntas', label: 'Preguntas' },
   { href: '/contacto', label: 'Contacto' },
