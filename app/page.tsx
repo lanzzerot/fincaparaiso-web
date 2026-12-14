@@ -104,7 +104,7 @@ export default function HomePage() {
    <div><Link className="fp-btn fp-btn--light" href="/comidas">Ver el menú</Link></div>
   </div>
   <div className="plates">
-   <Image src="/img/comida-almuerzo.jpg" alt="Plato de moro de habichuela negra, pescado frito y ensalada" width={568} height={190} sizes="(max-width: 820px) 100vw, 50vw" />
+   <Image src="/img/almuerzo-pescado.jpg" alt="Moro de habichuela negra, pescado frito y ensalada" width={1600} height={1600} sizes="(max-width: 820px) 100vw, 50vw" />
    <Image src="/img/cena-viveres.jpg" alt="Víveres con cebolla, salami, queso frito y huevo: los 3 golpes" width={1600} height={1067} sizes="(max-width: 820px) 100vw, 50vw" />
   </div>
  </div>

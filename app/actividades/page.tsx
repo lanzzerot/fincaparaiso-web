@@ -45,7 +45,7 @@ export default function ActividadesPage() {
    <li><Image src="/img/paseo-caballo.jpg" alt="Paseo a caballo por la finca" width={960} height={1280} style={{objectPosition:'50% 60%'}} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><span><Icon name="herradura" /></span><div>Paseo a caballo<small>RD$250 p/p · 20 min · 1 caballo</small></div></div></li>
    <li><Image src="/img/bote-remo-presa.jpg" alt="Paseo en bote de remo por la presa" width={1290} height={1287} style={{objectPosition:'60% 75%'}} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><span><Icon name="bote" /></span><div>Paseo en bote de remo<small>RD$250 p/p · 20 min · hasta 4 por bote</small></div></div></li>
    <li><Image src="/img/paddle-presa.jpg" alt="Paddle board en la presa" width={1290} height={1298} style={{objectPosition:'50% 55%'}} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><span><Icon name="remo" /></span><div>Paddle<small>RD$400 p/p · 40 min · 2 disponibles</small></div></div></li>
-   <li><Image src="/img/masaje-carpa.jpg" alt="Masaje al aire libre en la finca" width={960} height={1280} style={{objectPosition:'50% 60%'}} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><span><Icon name="spa" /></span><div>Masaje<small>Desde RD$400 · mín. 5 personas</small></div></div></li>
+   <li><Image src="/img/masaje-toldo.jpg" alt="Masaje al aire libre en la finca" width={960} height={1280} style={{objectPosition:'50% 60%'}} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><span><Icon name="spa" /></span><div>Masaje<small>Desde RD$400 · mín. 5 personas</small></div></div></li>
   </ul>
  </div>
 </section>
