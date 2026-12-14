@@ -23,7 +23,7 @@ export default function HomePage() {
    </ul>
   </div>
   <div className="hero__pic">
-   <Image src="/img/hero-carpa.jpg" alt="Casa de campaña en la grama frente a la presa, con montañas al fondo" width={590} height={276} sizes="(max-width: 820px) 100vw, 50vw" priority />
+   <Image src="/img/finca-camping-presa.jpg" alt="Área de camping con casas de campaña, hamacas y ranchos frente a la presa" width={1280} height={960} sizes="(max-width: 820px) 100vw, 50vw" priority />
    <p className="hero__stamp">Paraíso a otro nivel<small>Desde RD$600 la pasadía</small></p>
   </div>
  </div>
@@ -42,9 +42,9 @@ export default function HomePage() {
    <div className="fp-divider" role="presentation"><Icon name="hoja" className="i" /></div>
   </div>
   <div className="exp">
-   <Link href="/camping"><Image src="/img/act-hamacas.jpg" alt="Hamaca entre árboles frente a la presa" width={144} height={212} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><p className="fp-eyebrow">Etapa 1 · hasta 80 personas</p><h3>Camping</h3><p>Trae tu casa de acampar o te la tenemos lista con colchón inflable. Acceso a todo: kayak, baño en la presa, cocina a leña.</p><p className="p">desde <strong>RD$1,000</strong> por adulto</p><span className="go">Ver planes <Icon name="flecha" className="i" /></span></div></Link>
-   <Link href="/glamping"><Image src="/img/glamping-casita.jpg" alt="Rancho de techo de cana con casa de campaña y fogata" width={390} height={214} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><p className="fp-eyebrow">Etapa 2 · área exclusiva</p><h3>Glamping</h3><p>Ranchos privados con cama, sábanas y toallas, baño y ducha propios, cocina a gas y fogata.</p><p className="p">desde <strong>RD$5,500</strong> la noche</p><span className="go">Ver ranchos <Icon name="flecha" className="i" /></span></div></Link>
-   <Link href="/pasadia"><Image src="/img/lago-presa.jpg" alt="Vista panorámica de la presa rodeada de montañas" width={828} height={136} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><p className="fp-eyebrow">De 9:00 a.m. a 5:00 p.m.</p><h3>Pasadía</h3><p>Un día completo de kayak, pesca, hamacas, dominó y baño en la presa, con parqueo privado.</p><p className="p">desde <strong>RD$600</strong> por niño</p><span className="go">Ver detalles <Icon name="flecha" className="i" /></span></div></Link>
+   <Link href="/camping"><Image src="/img/camping-orilla.jpg" alt="Casas de campaña en la grama a la orilla de la presa al atardecer" width={960} height={1280} style={{objectPosition:'50% 65%'}} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><p className="fp-eyebrow">Etapa 1 · hasta 80 personas</p><h3>Camping</h3><p>Trae tu casa de acampar o te la tenemos lista con colchón inflable. Acceso a todo: kayak, baño en la presa, cocina a leña.</p><p className="p">desde <strong>RD$1,000</strong> por adulto</p><span className="go">Ver planes <Icon name="flecha" className="i" /></span></div></Link>
+   <Link href="/glamping"><Image src="/img/glamping-la-casita.jpg" alt="Rancho de glamping de techo de cana con casa de campaña y sillas rojas" width={720} height={1280} style={{objectPosition:'50% 72%'}} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><p className="fp-eyebrow">Etapa 2 · área exclusiva</p><h3>Glamping</h3><p>Ranchos privados con cama, sábanas y toallas, baño y ducha propios, cocina a gas y fogata.</p><p className="p">desde <strong>RD$5,500</strong> la noche</p><span className="go">Ver ranchos <Icon name="flecha" className="i" /></span></div></Link>
+   <Link href="/pasadia"><Image src="/img/presa-amanecer.jpg" alt="Vista panorámica de la presa rodeada de montañas" width={960} height={1280} style={{objectPosition:'50% 55%'}} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><p className="fp-eyebrow">De 9:00 a.m. a 5:00 p.m.</p><h3>Pasadía</h3><p>Un día completo de kayak, pesca, hamacas, dominó y baño en la presa, con parqueo privado.</p><p className="p">desde <strong>RD$600</strong> por niño</p><span className="go">Ver detalles <Icon name="flecha" className="i" /></span></div></Link>
   </div>
  </div>
 </section>
@@ -75,18 +75,42 @@ export default function HomePage() {
 <section className="band">
  <div className="wrap split">
   <div className="mosaic">
-   <Image src="/img/act-kayak.jpg" alt="Dos personas en kayak en la presa" width={138} height={212} sizes="(max-width: 820px) 100vw, 50vw" />
+   <Image src="/img/kayak-presa.jpg" alt="Dos personas en kayak en la presa" width={960} height={1280} style={{objectPosition:'50% 60%'}} sizes="(max-width: 820px) 100vw, 50vw" />
    <Image src="/img/act-fogata.jpg" alt="Fogata de noche junto al agua" width={126} height={212} sizes="(max-width: 820px) 100vw, 50vw" />
-   <Image src="/img/act-pesca.jpg" alt="Persona pescando desde la orilla" width={144} height={212} sizes="(max-width: 820px) 100vw, 50vw" />
+   <Image src="/img/pesca-presa.jpg" alt="Persona pescando desde la orilla" width={828} height={1464} style={{objectPosition:'50% 55%'}} sizes="(max-width: 820px) 100vw, 50vw" />
    <Image src="/img/act-paddle.jpg" alt="Dos personas en paddle board" width={216} height={156} sizes="(max-width: 820px) 100vw, 50vw" />
    <Image src="/img/act-caballo.jpg" alt="Paseo a caballo" width={218} height={156} sizes="(max-width: 820px) 100vw, 50vw" />
-   <Image src="/img/act-domino.jpg" alt="Juego de dominó en una mesa" width={138} height={212} sizes="(max-width: 820px) 100vw, 50vw" />
+   <Image src="/img/camping-colores.jpg" alt="Casas de campaña de colores frente a la presa" width={960} height={1280} style={{objectPosition:'50% 72%'}} sizes="(max-width: 820px) 100vw, 50vw" />
   </div>
   <div className="sec-head" style={{margin:'0'}}>
    <p className="fp-eyebrow">Actividades</p>
    <h2 className="h-sec">Días de kayak, noches de fogata</h2>
    <p className="lead">Seis actividades incluidas en el precio y cuatro extras para completar el plan: paseo a caballo, bote de remo, paddle y masaje.</p>
    <div><Link className="fp-btn fp-btn--primary" href="/actividades">Ver todas las actividades <Icon name="flecha" className="i" /></Link></div>
+  </div>
+ </div>
+</section>
+
+<section className="band" aria-labelledby="galeria-t">
+ <div className="wrap">
+  <div className="sec-head sec-head--c">
+   <p className="fp-eyebrow">Galería</p>
+   <h2 className="h-sec" id="galeria-t">Así se vive Finca Paraíso</h2>
+   <p className="lead">Fotos reales de la finca: la presa, el camping, los ranchos de glamping y las mañanas con café.</p>
+  </div>
+  <div className="gal">
+   <figure><Image src="/img/finca-camping-presa.jpg" alt="Casas de campaña, hamacas y ranchos frente a la presa" width={1280} height={960} sizes="(max-width: 600px) 80vw, 340px" /><figcaption>Casas de campaña, hamacas y ranchos frente a la presa</figcaption></figure>
+   <figure><Image src="/img/relax-presa.jpg" alt="Descansando frente a la presa" width={960} height={1280} sizes="(max-width: 600px) 80vw, 340px" /><figcaption>Descansando frente a la presa</figcaption></figure>
+   <figure><Image src="/img/kayak-presa.jpg" alt="Paseo en kayak" width={960} height={1280} sizes="(max-width: 600px) 80vw, 340px" /><figcaption>Paseo en kayak</figcaption></figure>
+   <figure><Image src="/img/camping-orilla.jpg" alt="Camping a la orilla al atardecer" width={960} height={1280} sizes="(max-width: 600px) 80vw, 340px" /><figcaption>Camping a la orilla al atardecer</figcaption></figure>
+   <figure><Image src="/img/glamping-la-mansion.jpg" alt="Glamping La Mansión por dentro" width={896} height={1195} sizes="(max-width: 600px) 80vw, 340px" /><figcaption>Glamping La Mansión por dentro</figcaption></figure>
+   <figure><Image src="/img/pesca-presa.jpg" alt="Pesca desde la orilla" width={828} height={1464} sizes="(max-width: 600px) 80vw, 340px" /><figcaption>Pesca desde la orilla</figcaption></figure>
+   <figure><Image src="/img/presa-amanecer.jpg" alt="Amanecer en la presa" width={960} height={1280} sizes="(max-width: 600px) 80vw, 340px" /><figcaption>Amanecer en la presa</figcaption></figure>
+   <figure><Image src="/img/cafe-fogata.jpg" alt="Café en el área de fogata" width={960} height={1280} sizes="(max-width: 600px) 80vw, 340px" /><figcaption>Café en el área de fogata</figcaption></figure>
+   <figure><Image src="/img/camping-colores.jpg" alt="Camping frente al agua" width={960} height={1280} sizes="(max-width: 600px) 80vw, 340px" /><figcaption>Camping frente al agua</figcaption></figure>
+   <figure><Image src="/img/glamping-la-casita.jpg" alt="Glamping La Casita" width={720} height={1280} sizes="(max-width: 600px) 80vw, 340px" /><figcaption>Glamping La Casita</figcaption></figure>
+   <figure><Image src="/img/camping-sendero.jpg" alt="Sendero entre las casas de campaña" width={960} height={1280} sizes="(max-width: 600px) 80vw, 340px" /><figcaption>Sendero entre las casas de campaña</figcaption></figure>
+   <figure><Image src="/img/glamping-rancho.jpg" alt="Rancho de glamping" width={1290} height={1526} sizes="(max-width: 600px) 80vw, 340px" /><figcaption>Rancho de glamping</figcaption></figure>
   </div>
  </div>
 </section>

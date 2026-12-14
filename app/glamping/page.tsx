@@ -22,7 +22,7 @@ export default function GlampingPage() {
    <p className="lead">Ranchos de techo de cana en un área exclusiva y privada, con cama de verdad, baño y ducha propios. Camping con comodidad.</p>
    <div className="chips"><span className="fp-badge"><Icon name="usuarios" />Capacidad: 25 personas</span><span className="fp-badge fp-badge--forest">Área exclusiva y privada</span></div>
   </div>
-  <Image src="/img/glamping-mansion.jpg" alt="Rancho de glamping La Mansión con casa de campaña, sillas rojas y hamaca" width={388} height={214} sizes="(max-width: 820px) 100vw, 50vw" priority />
+  <Image src="/img/glamping-rancho.jpg" alt="Rancho de glamping con techo de cana, casa de campaña y sillas rojas" width={1290} height={1526} style={{objectPosition:'50% 70%'}} sizes="(max-width: 820px) 100vw, 50vw" priority />
  </div>
 </section>
 <section className="band">
@@ -30,7 +30,7 @@ export default function GlampingPage() {
   <div className="sec-head sec-head--c"><h2 className="h-sec">Escoge tu rancho</h2><p className="lead">Precio por rancho, no por persona.</p></div>
   <div className="plans">
    <article className="fp-plan">
-    <div className="fp-plan__media"><Image src="/img/glamping-casita.jpg" alt="Rancho La Casita con casa de campaña y fogata encendida" width={390} height={214} sizes="(max-width: 820px) 100vw, 50vw" /></div>
+    <div className="fp-plan__media"><Image src="/img/glamping-la-casita.jpg" alt="Rancho La Casita con casa de campaña y dos sillas rojas" width={720} height={1280} style={{objectPosition:'50% 72%'}} sizes="(max-width: 820px) 100vw, 50vw" /></div>
     <div className="fp-plan__body">
      <p className="fp-eyebrow">Glamping para 2</p><h3 className="fp-plan__name">La Casita</h3>
      <ul className="fp-plan__prices"><li><span>1 noche</span><strong>RD$5,500</strong></li><li><span>2 noches</span><strong>RD$10,500</strong></li></ul>
@@ -40,7 +40,7 @@ export default function GlampingPage() {
    </article>
    <article className="fp-plan fp-plan--featured">
     <span className="fp-plan__ribbon fp-badge fp-badge--sun">Para familias</span>
-    <div className="fp-plan__media"><Image src="/img/glamping-mansion.jpg" alt="Rancho La Mansión con hamaca y sillas" width={388} height={214} sizes="(max-width: 820px) 100vw, 50vw" /></div>
+    <div className="fp-plan__media"><Image src="/img/glamping-la-mansion.jpg" alt="Rancho La Mansión con dos camas dentro de la casa de campaña, sillas y hamaca" width={896} height={1195} style={{objectPosition:'50% 72%'}} sizes="(max-width: 820px) 100vw, 50vw" /></div>
     <div className="fp-plan__body">
      <p className="fp-eyebrow">Glamping para 4</p><h3 className="fp-plan__name">La Mansión</h3>
      <ul className="fp-plan__prices"><li><span>1 noche</span><strong>RD$10,000</strong></li><li><span>2 noches</span><strong>RD$17,000</strong></li></ul>

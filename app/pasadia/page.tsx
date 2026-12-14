@@ -22,7 +22,7 @@ export default function PasadiaPage() {
    <p className="lead">Disfruta tu día: llega en la mañana, rema, pesca, báñate en la presa y descansa en una hamaca hasta la tarde.</p>
    <div className="chips"><span className="fp-badge"><Icon name="reloj" />9:00 a.m. a 5:00 p.m.</span><span className="fp-badge"><Icon name="calendario" />Viernes a domingo</span></div>
   </div>
-  <Image src="/img/lago-presa.jpg" alt="La presa rodeada de montañas verdes" width={828} height={136} sizes="(max-width: 820px) 100vw, 50vw" priority />
+  <Image src="/img/relax-presa.jpg" alt="Persona descansando en una silla frente a la presa y las montañas" width={960} height={1280} style={{objectPosition:'50% 55%'}} sizes="(max-width: 820px) 100vw, 50vw" priority />
  </div>
 </section>
 <section className="band">

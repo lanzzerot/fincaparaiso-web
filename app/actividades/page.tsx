@@ -21,18 +21,18 @@ export default function ActividadesPage() {
    <h1>Kayak, pesca y fogata: actividades en la finca</h1>
    <p className="lead">Todos los fines de semana, de viernes a domingo. Desconecta, respira y vive el paraíso.</p>
   </div>
-  <Image src="/img/act-kayak.jpg" alt="Kayaks en la presa" width={138} height={212} sizes="(max-width: 820px) 100vw, 50vw" priority />
+  <Image src="/img/kayak-presa.jpg" alt="Dos personas remando en kayak en la presa" width={960} height={1280} style={{objectPosition:'50% 60%'}} sizes="(max-width: 820px) 100vw, 50vw" priority />
  </div>
 </section>
 <section className="band">
  <div className="wrap">
   <div className="sec-head"><span><span className="fp-badge fp-badge--forest">Incluidas en el precio</span></span><h2 className="h-sec">Para todo el que se hospeda</h2></div>
   <ul className="acts">
-   <li><Image src="/img/act-kayak.jpg" alt="Kayaks en la presa" width={138} height={212} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><span><Icon name="kayak" /></span>Paseo en kayak</div></li>
-   <li><Image src="/img/act-pesca.jpg" alt="Pesca desde la orilla" width={144} height={212} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><span><Icon name="pesca" /></span>Derecho a pesca</div></li>
+   <li><Image src="/img/kayak-presa.jpg" alt="Dos personas remando en kayak en la presa" width={960} height={1280} style={{objectPosition:'50% 60%'}} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><span><Icon name="kayak" /></span>Paseo en kayak</div></li>
+   <li><Image src="/img/pesca-presa.jpg" alt="Persona pescando desde la orilla de la presa" width={828} height={1464} style={{objectPosition:'50% 55%'}} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><span><Icon name="pesca" /></span>Derecho a pesca</div></li>
    <li><Image src="/img/act-fogata.jpg" alt="Fogata nocturna" width={126} height={212} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><span><Icon name="fogata" /></span>Fogata</div></li>
    <li><Image src="/img/act-bano.jpg" alt="Personas bañándose en la presa" width={130} height={212} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><span><Icon name="nadar" /></span>Baño en la presa</div></li>
-   <li><Image src="/img/act-hamacas.jpg" alt="Hamaca entre árboles" width={144} height={212} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><span><Icon name="hamaca" /></span>Hamacas y columpios</div></li>
+   <li><Image src="/img/camping-sendero.jpg" alt="Hamacas y casas de campaña bajo los árboles" width={960} height={1280} style={{objectPosition:'50% 65%'}} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><span><Icon name="hamaca" /></span>Hamacas y columpios</div></li>
    <li><Image src="/img/act-domino.jpg" alt="Mesa de dominó" width={138} height={212} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><span><Icon name="domino" /></span>Juegos de mesa y dominó</div></li>
   </ul>
  </div>

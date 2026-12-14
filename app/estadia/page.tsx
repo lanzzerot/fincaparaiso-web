@@ -21,7 +21,7 @@ export default function EstadiaPage() {
    <h1>Información importante para tu estadía</h1>
    <p className="lead">Esta guía te ayudará a orientarte y disfrutar al máximo de tu estadía en Finca Paraíso. Gracias por ser parte de este proyecto.</p>
   </div>
-  <Image src="/img/act-hamacas.jpg" alt="Hamaca frente a la presa" width={144} height={212} sizes="(max-width: 820px) 100vw, 50vw" priority />
+  <Image src="/img/cafe-fogata.jpg" alt="Dos tazas de café frente al área de fogata y la presa" width={960} height={1280} style={{objectPosition:'50% 62%'}} sizes="(max-width: 820px) 100vw, 50vw" priority />
  </div>
 </section>
 <section className="band">

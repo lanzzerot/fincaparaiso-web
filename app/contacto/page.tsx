@@ -33,7 +33,7 @@ export default function ContactoPage() {
     <a className="fp-btn" href={SITE.mapsUrl} target="_blank" rel="noopener"><Icon name="ubicacion" className="i" />Ver Jayaco en el mapa</a>
    </div>
   </div>
-  <Image src="/img/lago-presa.jpg" alt="La presa entre montañas en Jayaco" width={828} height={136} sizes="(max-width: 820px) 100vw, 50vw" priority />
+  <Image src="/img/presa-amanecer.jpg" alt="Amanecer en la presa de Jayaco con botes en la orilla" width={960} height={1280} style={{objectPosition:'50% 55%'}} sizes="(max-width: 820px) 100vw, 50vw" priority />
  </div>
 </section>
 

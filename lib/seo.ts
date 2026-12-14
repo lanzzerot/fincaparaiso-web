@@ -45,7 +45,7 @@ export function businessJsonLd() {
       description: 'Proyecto ecológico de camping, glamping y pasadías a la orilla de la presa en Jayaco, Bonao. Kayak, pesca, fogata, hamacas y cocina a leña.',
       url: SITE_URL,
       logo: `${SITE_URL}/img/logo.svg`,
-      image: [`${SITE_URL}/opengraph-image.jpg`, `${SITE_URL}/img/hero-carpa.jpg`, `${SITE_URL}/img/glamping-casita.jpg`, `${SITE_URL}/img/glamping-mansion.jpg`],
+      image: [`${SITE_URL}/opengraph-image.jpg`, `${SITE_URL}/img/finca-camping-presa.jpg`, `${SITE_URL}/img/glamping-la-casita.jpg`, `${SITE_URL}/img/glamping-la-mansion.jpg`, `${SITE_URL}/img/relax-presa.jpg`, `${SITE_URL}/img/kayak-presa.jpg`],
       telephone: PHONE,
       priceRange: 'RD$600 – RD$17,000',
       currenciesAccepted: 'DOP',

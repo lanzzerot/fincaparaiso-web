@@ -22,7 +22,7 @@ export default function CampingPage() {
    <p className="lead">Acampa a la orilla de la presa con acceso a todas las instalaciones: baños, duchas, cocina a leña, BBQ, horno de pizza y parqueo.</p>
    <div className="chips"><span className="fp-badge"><Icon name="usuarios" />Capacidad: 80 personas</span><span className="fp-badge"><Icon name="reloj" />Check in 3:00 p.m.</span></div>
   </div>
-  <Image src="/img/hero-carpa.jpg" alt="Casa de campaña frente a la presa" width={590} height={276} sizes="(max-width: 820px) 100vw, 50vw" priority />
+  <Image src="/img/camping-colores.jpg" alt="Casas de campaña de colores en la grama frente a la presa" width={960} height={1280} style={{objectPosition:'50% 72%'}} sizes="(max-width: 820px) 100vw, 50vw" priority />
  </div>
 </section>
 <section className="band">
