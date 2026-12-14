@@ -1,0 +1,67 @@
+import type { Metadata } from 'next';
+import Link from 'next/link';
+import { Icon } from '@/components/Icon';
+
+export const metadata: Metadata = { title: 'Glamping', description: 'Glamping La Casita (2 personas) y La Mansión (4 personas): ranchos privados con cama, baño y ducha, fogata y kayak.' };
+
+export default function GlampingPage() {
+  return (
+    <>
+
+<section className="page-hero">
+ <div className="wrap page-hero__in">
+  <div>
+   <p className="crumb"><Link href="/">Inicio</Link> / Glamping</p>
+   <h1>Etapa 2: Glamping</h1>
+   <p className="lead">Ranchos de techo de cana en un área exclusiva y privada, con cama de verdad, baño y ducha propios. Camping con comodidad.</p>
+   <div className="chips"><span className="fp-badge"><Icon name="usuarios" />Capacidad: 25 personas</span><span className="fp-badge fp-badge--forest">Área exclusiva y privada</span></div>
+  </div>
+  <img src="/img/glamping-mansion.jpg" alt="Rancho de glamping La Mansión con casa de campaña, sillas rojas y hamaca" />
+ </div>
+</section>
+<section className="band">
+ <div className="wrap">
+  <div className="sec-head sec-head--c"><h2 className="h-sec">Escoge tu rancho</h2><p className="lead">Precio por rancho, no por persona.</p></div>
+  <div className="plans">
+   <article className="fp-plan">
+    <div className="fp-plan__media"><img src="/img/glamping-casita.jpg" alt="Rancho La Casita con casa de campaña y fogata encendida" /></div>
+    <div className="fp-plan__body">
+     <p className="fp-eyebrow">Glamping para 2</p><h3 className="fp-plan__name">La Casita</h3>
+     <ul className="fp-plan__prices"><li><span>1 noche</span><strong>RD$5,500</strong></li><li><span>2 noches</span><strong>RD$10,500</strong></li></ul>
+     <div className="fp-plan__meta"><span className="fp-badge"><Icon name="usuarios" />Capacidad para 2 personas</span></div>
+     <div className="fp-plan__cta"><Link className="fp-btn fp-btn--block" href="/reservar?plan=glamping-casita">Cotizar La Casita</Link></div>
+    </div>
+   </article>
+   <article className="fp-plan fp-plan--featured">
+    <span className="fp-plan__ribbon fp-badge fp-badge--sun">Para familias</span>
+    <div className="fp-plan__media"><img src="/img/glamping-mansion.jpg" alt="Rancho La Mansión con hamaca y sillas" /></div>
+    <div className="fp-plan__body">
+     <p className="fp-eyebrow">Glamping para 4</p><h3 className="fp-plan__name">La Mansión</h3>
+     <ul className="fp-plan__prices"><li><span>1 noche</span><strong>RD$10,000</strong></li><li><span>2 noches</span><strong>RD$17,000</strong></li></ul>
+     <div className="fp-plan__meta"><span className="fp-badge"><Icon name="usuarios" />Capacidad para 4 personas</span></div>
+     <div className="fp-plan__cta"><Link className="fp-btn fp-btn--sun fp-btn--block" href="/reservar?plan=glamping-mansion">Cotizar La Mansión</Link></div>
+    </div>
+   </article>
+  </div>
+ </div>
+</section>
+<section className="band band--sunk">
+ <div className="wrap">
+  <div className="sec-head sec-head--c"><h2 className="fp-brush">Incluye</h2></div>
+  <ul className="inc inc--4">
+   <li className="fp-feature fp-feature--stack"><span className="fp-feature__icon"><Icon name="cama" /></span>Cama con sábana y toallas</li>
+   <li className="fp-feature fp-feature--stack"><span className="fp-feature__icon"><Icon name="fogata" /></span>Fogata</li>
+   <li className="fp-feature fp-feature--stack"><span className="fp-feature__icon"><Icon name="kayak" /></span>Paseo en kayak</li>
+   <li className="fp-feature fp-feature--stack"><span className="fp-feature__icon"><Icon name="pesca" /></span>Derecho a pesca</li>
+   <li className="fp-feature fp-feature--stack"><span className="fp-feature__icon"><Icon name="olla" /></span>Cocina a gas y sus utensilios</li>
+   <li className="fp-feature fp-feature--stack"><span className="fp-feature__icon"><Icon name="ducha" /></span>Baño y ducha en área privada</li>
+   <li className="fp-feature fp-feature--stack"><span className="fp-feature__icon"><Icon name="auto" /></span>Parqueo privado</li>
+   <li className="fp-feature fp-feature--stack"><span className="fp-feature__icon"><Icon name="hoja" /></span>Acceso a todas las instalaciones</li>
+  </ul>
+  <p className="small" style={{textAlign:'center',marginTop:'28px'}}>Check in y check out a las 3:00 p.m. · Early check in RD$300 por persona.</p>
+ </div>
+</section>
+
+    </>
+  );
+}

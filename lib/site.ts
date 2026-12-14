@@ -1,0 +1,80 @@
+/* Datos del negocio: precios, planes, contenido. Editar aquí. */
+
+export const SITE = {
+  name: 'Finca Paraíso',
+  tagline: 'Proyecto ecológico',
+  url: 'https://fincaparaiso.do', // cambiar por el dominio real
+  // WhatsApp que recibe TODAS las cotizaciones y consultas (código de país + número, solo dígitos)
+  whatsapp: '18099404545',
+  whatsappDisplay: '809-940-4545',
+  instagram: '', // usuario sin @ (vacío = oculto)
+  location: 'Jayaco, Bonao, República Dominicana',
+  mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Jayaco%2C%20Bonao%2C%20Rep%C3%BAblica%20Dominicana',
+  payee: 'Indy Pou',
+};
+
+export type Exp = 'camping' | 'glamping' | 'pasadia';
+export type PlanId = 'camping-libre' | 'camping-sencillo' | 'glamping-casita' | 'glamping-mansion' | 'pasadia';
+
+export type PerPerson = { kind: 'person'; exp: Exp; name: string; ad: Record<1 | 2, number>; ni: Record<1 | 2, number> };
+export type PerUnit = { kind: 'unit'; exp: Exp; name: string; unit: Record<1 | 2, number>; cap: number };
+export type DayPass = { kind: 'day'; exp: Exp; name: string; ad: number; ni: number };
+export type Price = PerPerson | PerUnit | DayPass;
+
+export const PRICES: Record<PlanId, Price> = {
+  'camping-libre': { kind: 'person', exp: 'camping', name: 'Camping Libre', ad: { 1: 1000, 2: 1500 }, ni: { 1: 750, 2: 1125 } },
+  'camping-sencillo': { kind: 'person', exp: 'camping', name: 'Camping Sencillo', ad: { 1: 2000, 2: 3500 }, ni: { 1: 1500, 2: 2625 } },
+  'glamping-casita': { kind: 'unit', exp: 'glamping', name: 'Glamping La Casita', unit: { 1: 5500, 2: 10500 }, cap: 2 },
+  'glamping-mansion': { kind: 'unit', exp: 'glamping', name: 'Glamping La Mansión', unit: { 1: 10000, 2: 17000 }, cap: 4 },
+  pasadia: { kind: 'day', exp: 'pasadia', name: 'Pasadía', ad: 800, ni: 600 },
+};
+
+export const PLANS: Record<Exp, [PlanId, string, string][]> = {
+  camping: [['camping-libre', 'Libre', 'Traes tu casa de acampar'], ['camping-sencillo', 'Sencillo', 'Casa de campaña y colchón incluidos']],
+  glamping: [['glamping-casita', 'La Casita', 'Rancho para 2'], ['glamping-mansion', 'La Mansión', 'Rancho para 4']],
+  pasadia: [['pasadia', 'Pasadía', '9:00 a.m. a 5:00 p.m.']],
+};
+
+export const MEAL_PRICE = 1700;
+export const MEAL_MIN = 10;
+export const PASADIA_MEAL_MIN = 15;
+export const EARLY_PRICE = 300;
+
+export const EXTRAS = [
+  { id: 'Paseo en caballo', label: 'Caballo', icon: 'herradura' },
+  { id: 'Bote de remo', label: 'Bote de remo', icon: 'bote' },
+  { id: 'Paddle', label: 'Paddle', icon: 'remo' },
+  { id: 'Masaje', label: 'Masaje', icon: 'spa' },
+] as const;
+
+export const PACK = ['Bulto o mochila', 'Foco y abanico portátil', 'Bloqueador solar', 'Repelente', 'Productos de aseo', 'Toalla y sábanas', 'Tenis o crocs', 'Silla de playa', 'Traje de baño', 'Neverita con hielo', 'Snack', 'Medicamentos'];
+
+export const FAQ: [string, string][] = [
+  ['¿Qué días abren?', 'De viernes a domingo y lunes feriados, siempre bajo reserva previa.'],
+  ['¿Con cuánto tiempo debo reservar?', 'De 5 a 3 días antes, a más tardar el jueves. Si es el mismo día, solo si confirmas el pago de inmediato.'],
+  ['¿Cómo se paga?', 'Por transferencia a nuestras cuentas a nombre de Indy Pou. Te compartimos los datos por WhatsApp al confirmar disponibilidad.'],
+  ['¿Puedo cancelar?', 'El pago no aplica devolución. Puedes cambiar la fecha si cancelas con 2 días de antelación, y el crédito es válido por 3 meses.'],
+  ['¿A qué hora es el check in?', 'Check in y check out a las 3:00 p.m. Si quieres llegar antes, el early check in cuesta RD$300 por persona. La pasadía es de 9:00 a.m. a 5:00 p.m.'],
+  ['¿Qué diferencia hay entre Camping Libre y Sencillo?', 'En Libre traes tu propia casa de acampar. En Sencillo te damos casa de campaña y colchón inflable. Ambos incluyen kayak, pesca, baño en la presa, cocina, BBQ, horno de pizza, fogata, hamacas y dominó.'],
+  ['¿Qué incluye el glamping?', 'Rancho en área exclusiva y privada con cama, sábana y toallas, fogata, kayak, pesca, cocina a gas con utensilios, baño y ducha privados, parqueo y acceso a toda la finca. La Casita es para 2 personas y La Mansión para 4.'],
+  ['¿Hay luz eléctrica?', 'No. La finca no cuenta con energía eléctrica: trae cargador portátil, foco y abanico portátil en temporada de calor.'],
+  ['¿Puedo llevar a mi mascota?', 'Sí, máximo 2 mascotas pequeñas por grupo de 8 personas. Deben estar donde no molesten a otros huéspedes, debes recoger sus heces y en la noche deben estar amarradas.'],
+  ['¿Cómo llego?', 'Enviamos la ubicación al confirmar el pago. Hay 2.5 km de camino no asfaltado: entran todos los vehículos, mejor si es alto, y con mucha lluvia solo 4×4.'],
+  ['¿Puedo cocinar?', 'Sí. El camping y la pasadía incluyen la cocina a leña, el BBQ, el horno de pizza y sus utensilios; solo friégalos al terminar. También ofrecemos el Combo de las 3 comidas a RD$1,700 por persona para grupos de 10 o más.'],
+  ['¿El área es privada?', 'El camping es un área compartida con otros huéspedes. Si buscas privacidad, el glamping está en un área exclusiva.'],
+  ['¿Hay mosquitos o ranas?', 'Estamos junto a la presa: trae repelente, protector solar y ropa de manga larga. También aparecen ranas; si les tienes fobia, no te recomendamos reservar.'],
+];
+
+export const NAV = [
+  { href: '/camping', label: 'Camping' },
+  { href: '/glamping', label: 'Glamping' },
+  { href: '/pasadia', label: 'Pasadía' },
+  { href: '/comidas', label: 'Comidas' },
+  { href: '/actividades', label: 'Actividades' },
+  { href: '/estadia', label: 'Tu estadía' },
+  { href: '/preguntas', label: 'Preguntas' },
+  { href: '/contacto', label: 'Contacto' },
+];
+
+export const money = (n: number) => 'RD$' + Math.round(n).toLocaleString('en-US');
+export const waLink = (text: string) => `https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(text)}`;
