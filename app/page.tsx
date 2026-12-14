@@ -12,7 +12,6 @@ export default function HomePage() {
  <div className="wrap hero__in">
   <div>
    <p className="hello">¡Bienvenidos!</p>
-   <p className="hero__place"><Icon name="ubicacion" className="i" />Presa Rincón · Bonao, RD</p>
    <h1>Camping, glamping y pasadías en la Presa Rincón, Bonao</h1>
    <p className="lead">Aquí comienza una experiencia en contacto con la naturaleza: kayak, pesca, fogata, cocina a leña y noches bajo las estrellas a orillas de la Presa Rincón, en Jayaco, Bonao.</p>
    <div className="hero__cta">
@@ -20,8 +19,9 @@ export default function HomePage() {
     <Link className="fp-btn" href="/camping">Ver planes y precios</Link>
    </div>
    <ul className="hero__facts">
-    <li><Icon name="calendario" className="i" />Viernes a domingo y lunes feriados · Grupos de más de 5: cualquier día</li>
-    <li><Icon name="ubicacion" className="i" />Jayaco, Bonao</li>
+    <li><Icon name="calendario" className="i" />Viernes a domingo y lunes feriados</li>
+    <li><Icon name="usuarios" className="i" />Grupos de 6 o más: reserven los días y noches que quieran</li>
+    <li><Icon name="ubicacion" className="i" />Presa Rincón, Bonao</li>
     <li><Icon name="hoja" className="i" />Proyecto ecológico</li>
    </ul>
   </div>
@@ -79,7 +79,7 @@ export default function HomePage() {
  <div className="wrap split">
   <div className="mosaic">
    <Image src="/img/kayak-presa.jpg" alt="Dos personas en kayak en la presa" width={960} height={1280} style={{objectPosition:'50% 60%'}} sizes="(max-width: 820px) 100vw, 50vw" />
-   <Image src="/img/act-fogata.jpg" alt="Fogata de noche junto al agua" width={126} height={212} sizes="(max-width: 820px) 100vw, 50vw" />
+   <Image src="/img/fogata-amigas.jpg" alt="Fogata de noche en la finca" width={1200} height={1600} style={{objectPosition:'40% 65%'}} sizes="(max-width: 820px) 100vw, 50vw" />
    <Image src="/img/pesca-presa.jpg" alt="Persona pescando desde la orilla" width={828} height={1464} style={{objectPosition:'50% 55%'}} sizes="(max-width: 820px) 100vw, 50vw" />
    <Image src="/img/paddle-presa.jpg" alt="Paddle board en la presa" width={1290} height={1298} sizes="(max-width: 820px) 100vw, 50vw" />
    <Image src="/img/paseo-caballo.jpg" alt="Paseo a caballo por la finca" width={960} height={1280} sizes="(max-width: 820px) 100vw, 50vw" />

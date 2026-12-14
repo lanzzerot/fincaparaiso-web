@@ -30,11 +30,11 @@ export default function ActividadesPage() {
   <div className="sec-head"><span><span className="fp-badge fp-badge--forest">Incluidas en el precio</span></span><h2 className="h-sec">Para todo el que se hospeda</h2></div>
   <ul className="acts">
    <li><Image src="/img/kayak-presa.jpg" alt="Dos personas remando en kayak en la presa" width={960} height={1280} style={{objectPosition:'50% 60%'}} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><span><Icon name="kayak" /></span>Paseo en kayak</div></li>
-   <li><Image src="/img/pesca-presa.jpg" alt="Persona pescando desde la orilla de la presa" width={828} height={1464} style={{objectPosition:'50% 55%'}} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><span><Icon name="pesca" /></span>Derecho a pesca</div></li>
-   <li><Image src="/img/act-fogata.jpg" alt="Fogata nocturna" width={126} height={212} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><span><Icon name="fogata" /></span>Fogata</div></li>
+   <li><Image src="/img/pesca-montanas.jpg" alt="Pescando en la orilla de la Presa Rincón con las montañas de Bonao" width={1290} height={960} style={{objectPosition:'40% 50%'}} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><span><Icon name="pesca" /></span>Derecho a pesca</div></li>
+   <li><Image src="/img/fogata-amigas.jpg" alt="Amigas asando malvaviscos en la fogata" width={1200} height={1600} style={{objectPosition:'40% 65%'}} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><span><Icon name="fogata" /></span>Fogata</div></li>
    <li><Image src="/img/bano-presa.jpg" alt="Baño en la presa con chaleco salvavidas" width={1200} height={1600} style={{objectPosition:'50% 40%'}} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><span><Icon name="nadar" /></span>Baño en la presa</div></li>
    <li><Image src="/img/camping-sendero.jpg" alt="Hamacas y casas de campaña bajo los árboles" width={960} height={1280} style={{objectPosition:'50% 65%'}} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><span><Icon name="hamaca" /></span>Hamacas y columpios</div></li>
-   <li><Image src="/img/act-domino.jpg" alt="Mesa de dominó" width={138} height={212} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><span><Icon name="domino" /></span>Juegos de mesa y dominó</div></li>
+   <li><Image src="/img/domino-mesa.jpg" alt="Mesa de dominó de Finca Paraíso con una limonada" width={1199} height={1312} style={{objectPosition:'50% 55%'}} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><span><Icon name="domino" /></span>Juegos de mesa y dominó</div></li>
   </ul>
  </div>
 </section>
