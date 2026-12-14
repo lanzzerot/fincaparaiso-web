@@ -27,8 +27,8 @@ export default function ComidasPage() {
 </section>
 <section className="band">
  <div className="wrap menu">
-  <article className="dish"><Image src="/img/comida-cena.jpg" alt="Víveres con salami, queso y huevos" width={670} height={196} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><h3 className="fp-brush fp-brush--sm">Cena</h3><p>Víveres y los 3 golpes.</p><p className="small" style={{marginTop:'8px'}}>Primer día</p></div></article>
-  <article className="dish"><Image src="/img/comida-desayuno.jpg" alt="Sándwiches de jamón y queso" width={642} height={152} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><h3 className="fp-brush fp-brush--sm">Desayuno</h3><p>Sándwich de jamón y queso.</p><p className="small" style={{marginTop:'8px'}}>Segundo día</p></div></article>
+  <article className="dish"><Image src="/img/cena-viveres.jpg" alt="Víveres con cebolla, salami, queso frito y huevo: los 3 golpes" width={1600} height={1067} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><h3 className="fp-brush fp-brush--sm">Cena</h3><p>Víveres y los 3 golpes.</p><p className="small" style={{marginTop:'8px'}}>Primer día</p></div></article>
+  <article className="dish"><Image src="/img/desayuno-sandwich.jpg" alt="Sándwich de jamón y queso tostado" width={1600} height={1067} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><h3 className="fp-brush fp-brush--sm">Desayuno</h3><p>Sándwich de jamón y queso.</p><p className="small" style={{marginTop:'8px'}}>Segundo día</p></div></article>
   <article className="dish"><Image src="/img/comida-almuerzo.jpg" alt="Moro, pescado frito y ensalada" width={568} height={190} sizes="(max-width: 820px) 100vw, 50vw" /><div className="b"><h3 className="fp-brush fp-brush--sm">Almuerzo</h3><ol><li>Moro de habichuela negra, pescado frito y ensalada verde</li><li>Arroz, habichuela, pollo guisado y ensalada</li></ol><p className="small" style={{marginTop:'8px'}}>Segundo día · elige una opción para el grupo</p></div></article>
  </div>
 </section>

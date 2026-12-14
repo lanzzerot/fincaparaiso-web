@@ -105,7 +105,7 @@ export default function HomePage() {
   </div>
   <div className="plates">
    <Image src="/img/comida-almuerzo.jpg" alt="Plato de moro de habichuela negra, pescado frito y ensalada" width={568} height={190} sizes="(max-width: 820px) 100vw, 50vw" />
-   <Image src="/img/comida-cena.jpg" alt="Plato de víveres con salami, queso frito y huevos" width={670} height={196} sizes="(max-width: 820px) 100vw, 50vw" />
+   <Image src="/img/cena-viveres.jpg" alt="Víveres con cebolla, salami, queso frito y huevo: los 3 golpes" width={1600} height={1067} sizes="(max-width: 820px) 100vw, 50vw" />
   </div>
  </div>
 </section>

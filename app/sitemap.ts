@@ -8,7 +8,7 @@ const ROUTES: [string, number, string[]][] = [
   ['/camping', 0.9, ['camping-colores', 'camping-orilla', 'camping-sendero']],
   ['/glamping', 0.9, ['glamping-principal', 'glamping-rancho', 'glamping-la-casita', 'glamping-la-mansion']],
   ['/pasadia', 0.9, ['relax-presa', 'presa-amanecer']],
-  ['/comidas', 0.7, ['comida-almuerzo', 'comida-cena', 'comida-desayuno']],
+  ['/comidas', 0.7, ['comida-almuerzo', 'cena-viveres', 'desayuno-sandwich']],
   ['/actividades', 0.7, ['kayak-presa', 'fogata-amigas', 'pesca-montanas', 'domino-mesa', 'camping-sendero', 'paseo-caballo', 'paddle-presa']],
   ['/masajes', 0.8, ['masaje-presa', 'masaje-toldo', 'masaje-espalda', 'masaje-carpa']],
   ['/bodas', 0.8, WEDDINGS.map((g) => g.src.replace('/img/', '').replace('.jpg', ''))],
