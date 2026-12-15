@@ -5,7 +5,7 @@ import { BreadcrumbLd } from '@/components/Breadcrumb';
 import Link from 'next/link';
 import { Icon } from '@/components/Icon';
 import { PackList } from '@/components/PackList';
-import { RULES } from '@/lib/site';
+import { RULES, CANCEL_POLICY } from '@/lib/site';
 import type { IconName } from '@/lib/icons';
 
 
@@ -44,7 +44,7 @@ export default function EstadiaPage() {
     <li>Pagos vía transferencia a nuestras cuentas a nombre de Indy Pou.</li>
     <li>Válido por 3 meses.</li>
    </ul>
-   <div className="fp-note fp-note--alert"><Icon name="alerta" /><p>El pago no aplica devolución, solo cambio de fecha siempre y cuando canceles con 2 días de antelación.</p></div>
+   <div className="fp-note fp-note--alert"><Icon name="alerta" /><p>El pago no aplica devolución. Cambio de fecha avisando con 3 días o más de antelación. <a href="#cancelacion">Ver política de cancelación</a>.</p></div>
   </article>
   <article className="gcard">
    <h2 className="fp-brush fp-brush--sm">Acceso</h2>
@@ -68,6 +68,14 @@ export default function EstadiaPage() {
     ))}
    </ol>
    <p className="rules__end">Gracias por cuidar este paraíso natural y hacer de tu visita una experiencia inolvidable.<small>Disfruta, respeta y conserva.</small></p>
+  </article>
+  <article className="gcard gcard--wide" id="cancelacion">
+   <h2 className="fp-brush fp-brush--sm">Política de cancelación y cambio de fecha</h2>
+   <div className="cpol">
+    {CANCEL_POLICY.map(([t, d]) => (
+     <div key={t}><h3>{t}</h3><p>{d}</p></div>
+    ))}
+   </div>
   </article>
   <article className="gcard gcard--wide">
    <h2 className="fp-brush fp-brush--sm">Recomendaciones</h2>

@@ -82,6 +82,12 @@ export const WEDDING_PLANS = [
 
 export const PACK = ['Bulto o mochila', 'Foco y abanico portátil', 'Bloqueador solar', 'Repelente', 'Productos de aseo', 'Toalla y sábanas', 'Tenis o crocs', 'Silla de playa', 'Traje de baño', 'Neverita con hielo', 'Snack', 'Medicamentos'];
 
+export const CANCEL_POLICY: [string, string][] = [
+  ['Con 3 días o más de antelación', 'Las cancelaciones deberán notificarse con un mínimo de 3 días de antelación a la fecha reservada. En estos casos no se realizan devoluciones de dinero; únicamente se permite un cambio de fecha, sujeto a disponibilidad y válido por un período de 3 meses.'],
+  ['Con 1 o 2 días de antelación', 'Las cancelaciones realizadas con 1 o 2 días de antelación no tendrán derecho a cambio de fecha, excepto cuando se presenten documentos que justifiquen motivos de salud.'],
+  ['Por condiciones climáticas', 'Si se presentan condiciones climáticas desfavorables que representen un riesgo para nuestros visitantes o impidan el acceso y el desarrollo seguro de las actividades, Finca Paraíso podrá suspender las operaciones. Las reservaciones afectadas podrán reprogramarse sin penalidad ni cargos adicionales, a solicitud del huésped y sujetas a disponibilidad, dentro de los próximos 3 meses.'],
+];
+
 export const FAQ: [string, string][] = [
   ['¿Qué días abren?', 'De viernes a domingo y lunes feriados, siempre bajo reserva previa. Para grupos de más de 5 personas abrimos cualquier día.'],
   ['¿Con cuánto tiempo debo reservar?', 'De 5 a 3 días antes, a más tardar el jueves. Si es el mismo día, solo si confirmas el pago de inmediato.'],
@@ -89,7 +95,7 @@ export const FAQ: [string, string][] = [
   ['¿Puedo quedarme más de 2 noches u otros días?', 'Normalmente abrimos de viernes a domingo (hasta 2 noches) y lunes feriados. Para grupos de más de 5 personas abrimos las noches y los días que quieran: elige las noches en el cotizador y te confirmamos por WhatsApp.'],
   ['¿Tienen descuentos para grupos?', 'Sí. Grupos de 20 personas en adelante tienen 10% de descuento. A partir de 30 personas, 10% de descuento y 2 staff gratis. El cotizador lo aplica solo.'],
   ['¿Cuánto cuestan el bote, el caballo y el paddle?', 'Paseo en bote de remo RD$250 por persona (20 min, hasta 4 por bote), paseo a caballo RD$250 por persona (20 min, 1 caballo) y paddle RD$400 por persona (40 min, 2 disponibles).'],
-  ['¿Puedo cancelar?', 'El pago no aplica devolución. Puedes cambiar la fecha si cancelas con 2 días de antelación, y el crédito es válido por 3 meses.'],
+  ['¿Puedo cancelar o cambiar la fecha?', 'No hay devolución de dinero. Si avisas con 3 días o más de antelación, puedes cambiar la fecha (sujeto a disponibilidad, válido por 3 meses). Con 1 o 2 días de antelación no aplica cambio de fecha, salvo con documentos que justifiquen motivos de salud. Si suspendemos por mal tiempo, reprogramas sin cargos dentro de los próximos 3 meses.'],
   ['¿A qué hora es el check in?', 'Check in y check out a las 3:00 p.m.: 24 horas para disfrutar del Paraíso. Si quieres llegar antes, el early check in cuesta RD$300 por persona. La pasadía es de 9:00 a.m. a 5:00 p.m.'],
   ['¿Qué diferencia hay entre Camping Libre y Sencillo?', 'En Libre traes tu propia casa de acampar. En Sencillo te damos casa de campaña y colchón inflable. Ambos incluyen kayak, pesca, baño en la presa, cocina, BBQ, horno de pizza, fogata, hamacas y dominó.'],
   ['¿Qué incluye el glamping?', 'Glamping en área exclusiva y privada con cama, sábana y toallas, fogata, kayak, pesca, cocina a gas con utensilios, baño y ducha privados, parqueo y acceso a toda la finca. La Casita es para 2 personas y La Mansión para 4.'],
